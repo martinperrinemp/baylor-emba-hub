@@ -745,10 +745,10 @@
       "assignment_type": "Exam",
       "verification_status": "verified",
       "source_type": "student_supplied_canvas_assignments",
-      "source_reference": "Student-supplied Canvas course gradebook assignment list, Oct 17, 2026. Titles and deadline times transcribed; NO personal grades, scores, submissions or status published. Independently confirm with active Canvas before relying on consequential deadlines. Enrolled student reviewed the Fall 2026 checklist on 2026-10-21 and affirmed the listed dates, with QBA exam module corrections. Student-maintained confirmation; no live Canvas integration or independently audited instructor material.",
-      "last_verified_at": "2026-10-21",
+      "source_reference": "Student-supplied Canvas course gradebook assignment list, Oct 17, 2026. Titles and deadline times transcribed; NO personal grades, scores, submissions or status published. Independently confirm with active Canvas before relying on consequential deadlines. Enrolled student reviewed the Fall 2026 checklist on 2026-10-21 and affirmed the listed dates, with QBA exam module corrections. Student-maintained confirmation; no live Canvas integration or independently audited instructor material. On December 9, 2026 (America/Chicago), the enrolled repository maintainer directly reported that the QBA Final Exam deadline had moved to December 15, 2026 at 11:59 PM CST and requested a Hub update. This later student report supersedes the former deadline. Not independently checked against current Canvas.",
+      "last_verified_at": "2026-12-09",
       "presentation_at": null,
-      "submission_due_at": "2026-12-11T23:59:00-06:00",
+      "submission_due_at": "2026-12-15T23:59:00-06:00",
       "official_due_at": null
     },
     {
