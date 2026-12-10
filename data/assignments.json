@@ -759,11 +759,13 @@
       "assignment_type": "Deliverable",
       "verification_status": "verified",
       "source_type": "student_supplied_canvas_assignments",
-      "source_reference": "Student-supplied Canvas course gradebook assignment list, Oct 17, 2026. Titles and deadline times transcribed; NO personal grades, scores, submissions or status published. Independently confirm with active Canvas before relying on consequential deadlines. Enrolled student reviewed the Fall 2026 checklist on 2026-10-21 and affirmed the listed dates, with QBA exam module corrections. Student-maintained confirmation; no live Canvas integration or independently audited instructor material.",
-      "last_verified_at": "2026-10-21",
+      "source_reference": "Student-supplied Canvas course gradebook assignment list, Oct 17, 2026. Titles and deadline times transcribed; NO personal grades, scores, submissions or status published. Independently confirm with active Canvas before relying on consequential deadlines. Enrolled student reviewed the Fall 2026 checklist on 2026-10-21 and affirmed the listed dates, with QBA exam module corrections. Student-maintained confirmation; no live Canvas integration or independently audited instructor material. On December 9, 2026 (America/Chicago), enrolled repository maintainer directly reported this deliverable was cancelled and requested a Hub update; no student submission required. The original deadline is preserved in the change log. This later student report was not independently rechecked in Canvas.",
+      "last_verified_at": "2026-12-09",
       "presentation_at": null,
-      "submission_due_at": "2026-12-11T23:59:00-06:00",
-      "official_due_at": null
+      "submission_due_at": null,
+      "official_due_at": null,
+      "record_status": "cancelled",
+      "cancellation_note": "QBA 5330 Module 5 Deliverable cancelled; no submission required. Reported directly by enrolled cohort Hub owner on December 9, 2026 (America/Chicago). Supersedes the original December 11, 2026 11:59 PM CST deadline; not independently checked against Canvas."
     },
     {
       "id": "mgt-5311-culminating-leadership-self-reflection-paper",

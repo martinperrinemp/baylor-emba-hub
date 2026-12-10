@@ -237,6 +237,29 @@
       "source_type": "student_reported_deadline_change",
       "source_reference": "Enrolled repository maintainer directly reported the revised final-exam deadline and requested publication in the shared EMBA Hub on December 9, 2026 (America/Chicago); no independent Canvas read was performed.",
       "summary": "QBA 5330 Module 6 Final Exam submission deadline moved from Friday, December 11 at 11:59 PM CST to Tuesday, December 15 at 11:59 PM CST. QBA Module 5 Deliverable and private student progress were not changed."
+    },
+    {
+      "id": "2026-12-09-qba-module-5-deliverable-cancelled",
+      "knowledge_revision": 5,
+      "date": "2026-12-09",
+      "title": "QBA 5330 Module 5 Deliverable cancelled",
+      "course_id": "QBA 5330",
+      "assignment_id": "qba-5330-module-5-module-5-deliverable",
+      "field": "record_status",
+      "old_value": null,
+      "new_value": "cancelled",
+      "related_field_changes": [
+        {
+          "field": "submission_due_at",
+          "old_value": "2026-12-11T23:59:00-06:00",
+          "new_value": null
+        }
+      ],
+      "change_type": "assignment_cancellation",
+      "status": "approved_by_enrolled_repository_maintainer",
+      "source_type": "student_reported_cancellation",
+      "source_reference": "Enrolled repository maintainer directly reported on December 9, 2026 (America/Chicago) that QBA Module 5 was cancelled and explicitly requested updating the shared Hub. No independent Canvas read was performed.",
+      "summary": "QBA 5330 Module 5 Deliverable is cancelled; its former Friday, December 11, 2026 11:59 PM CST due date has been retired. The assignment remains as a historical record, but no submission is required. The QBA 5330 Final Exam deadline on December 15 is unchanged."
     }
   ]
 }

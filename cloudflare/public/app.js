@@ -59,7 +59,7 @@ function todayChicago(){
 }
 function renderAssignments(data){
  const container=$("assignment-list");
- const recs=(Array.isArray(data?.records)?data.records:[]).filter(r=>r.record_status!=="superseded_aggregate");
+ const recs=(Array.isArray(data?.records)?data.records:[]).filter(r=>r.record_status!=="superseded_aggregate"&&r.record_status!=="cancelled");
  const reviewed=recs.filter(isReviewed);
  const filter=$("course-filter");
  const dateFilter=$("date-filter");
