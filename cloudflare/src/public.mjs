@@ -3,6 +3,7 @@
 export const PUBLIC_DATA_FILES = Object.freeze([
   "manifest.json",
   "assignments.json",
+  "terms.json",
   "prep.json",
   "program-calendar.json",
   "resources.json",

@@ -9,6 +9,7 @@ test("Only explicitly public JSON filenames can be retrieved",async()=>{
  assert.equal(fetched,false);
  assert.deepEqual(PUBLIC_DATA_FILES.includes("assignments.json"),true);
  assert.equal(PUBLIC_DATA_FILES.includes("prep.json"),true);
+ assert.equal(PUBLIC_DATA_FILES.includes("terms.json"),true);
 });
 
 test("Serves allowed GitHub JSON with short-lived public caching",async()=>{
