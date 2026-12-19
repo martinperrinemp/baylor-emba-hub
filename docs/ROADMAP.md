@@ -11,6 +11,8 @@
 
 ## Now: Spring 2027 rollover
 
+**Owner-approved implementation details:** [Spring rollover decisions](ROLLOVER-IMPLEMENTATION-DECISIONS.md). The term-aware import and assignment knowledge extensions are still **pending implementation**. Existing website is a read-only academic dashboard; the requested Courses → Active / Previous presentation is a scoped rollover change.
+
 | Sequence | Workstream | Acceptance criterion |
 | --- | --- | --- |
 | **1. Source intake** | Collect current, student-authorized Spring syllabi, course schedules, assignments and prep instructions. | All new course offerings and the first upcoming class weekend are mapped; unknown or conflicting details explicitly flagged. No automated Canvas access. |

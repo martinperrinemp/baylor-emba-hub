@@ -1,5 +1,7 @@
 # Manual semester import
 
+> **December 19, 2026 owner design decisions:** see [Spring rollover implementation decisions](ROLLOVER-IMPLEMENTATION-DECISIONS.md). That document now governs the desired assignment fields, grading weights, AI-policy fallback/conflict handling, source-dated history, student note separation, and explicit owner sign-off before publishing. The structure below remains an **illustrative design**, not an implemented importer.
+
 **Updated: December 19, 2026.** No Canvas integration or personalized calendar feed is used. A designated volunteer prepares a reviewable, public-safe summary from current, **authorized** student-visible syllabi, assignments and instructor guidance. Fall 2026 import is already in the Hub; Spring 2027 rollover is now the active build.
 
 ## Current capability versus the intended Spring enhancement

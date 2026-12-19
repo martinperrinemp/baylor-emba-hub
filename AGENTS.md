@@ -16,6 +16,10 @@ Applies to any AI assistant using this repository. This is a **public, unofficia
 - `cloudflare/package.json` contains `npm test` and `npm run check`; run them for relevant changes along with static/data checks. Do not claim a test passed unless executed. Draft the PR and let the owner review it.
 - Continue to present the site as **unofficial and student-maintained**, with Baylor Green `#154734` and University Gold `#FFB81C`; no recreated official logo. See [brand guidance](docs/BRAND-THEME.md).
 
+## Spring 2027 rollover implementation brief (December 19, 2026)
+
+Read [owner-approved rollover design decisions](docs/ROLLOVER-IMPLEMENTATION-DECISIONS.md) before implementing term-aware catalogs, assignment guidance, AI-policy fallback, private-note separation, or semester publication. Stage only public-safe previews in a reviewed GitHub PR; **never treat a draft PR as approved source data or claim a source was independently checked in Canvas**. The owner explicitly approves coursework publication; this documentation decision is not approval of future Spring records. Assignment help is optional and must not proactively offer to author assessed papers. Keep public Hub a read-only dashboard, with Active / Previous course grouping.
+
 ## Latest progress integration decision (October 16, 2026 CDT)
 
 **Preferred tested path:** With a student's **authorized** Google Drive/Sheets write connection, use that student's **private Google Sheet** as the persistent progress store. The owner's connected ChatGPT account completed an actual status update/read-back and a new-Project-conversation update/read-back; ChatGPT Free and Claude Free remain **untested**. See [Roadmap](docs/ROADMAP.md) and [Pilot](docs/AI-PROJECT-PILOT.md). Never claim a connector works for another student/account without testing.
