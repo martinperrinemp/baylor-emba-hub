@@ -1,9 +1,10 @@
 """Validate public machine-readable files and basic cross-file integrity (stdlib only)."""
 import json
 from pathlib import Path
+from rollover import check_rollover
 
 ROOT = Path(__file__).resolve().parent.parent
-FILES = ["manifest", "assignments", "prep", "resources", "ai-policies", "lessons-learned", "changes", "open-alerts"]
+FILES = ["manifest", "assignments", "prep", "resources", "ai-policies", "lessons-learned", "changes", "open-alerts", "terms"]
 PREP_DATE_MEANINGS = {
     "preparation_or_discussion_date_from_original_tracker_not_necessarily_a_submission_deadline",
     "class_session_discussion_date_only_NOT_a_canvas_submission_deadline",
@@ -66,6 +67,7 @@ def validate():
         if p["verification_status"] != "verified":
             assert p.get("verified_permission") is False, "Unverified policy cannot grant permission"
 
+    check_rollover(data)
     assert len(data["changes"]["changes"]) <= manifest["knowledge_revision"], "Changes exceed revision"
     return True
 
