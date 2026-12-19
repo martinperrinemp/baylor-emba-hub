@@ -1,39 +1,52 @@
 # EMBA Cohort Hub | Active roadmap
 
-**Updated: October 17, 2026.** The Hub is an unofficial, student-led resource for the Baylor MBA in Dallas Class of 2028. It will become an **AI-first cohort resource center**: assistants plan each student's week from shared public sources and the student's own private progress Sheet; the website emphasizes announcements, useful contributions, and student benefits.
+**Updated: December 19, 2026.** This is an unofficial, student-maintained resource for the Baylor MBA in Dallas Class of 2028. The Hub's shared GitHub catalogs provide academic reference data; each student's private ChatGPT/Claude Project and Google Sheet preserve their own progress.
 
-**Platform update (October 20, 2026):** The owner tested both ChatGPT and Claude end-to-end in the specified onboarding setups; Claude Free also worked. Gemini is **unsupported** after failed live academic data retrieval and unreliable private Google Sheet updates. The public Hub promotes ChatGPT and Claude only; the old Gemini page displays an unsupported notice. Gemini documentation is kept for historical reference, not recommended to students. Independently verify coursework dates against Canvas; the published Fall records remain provisional and `knowledge_revision` remains 0. The GitHub correction form remains available, and Cloudflare proposal intake is paused.
+## December 2026 owner decision
 
-**Reading & Prep extension (October 20, 2026):** The shared blank Sheet and owner private tracker now have START HERE, Progress and Reading & Prep tabs. The new tab contains 104 distinct prep IDs from `data/prep.json`, all with blank personal statuses. Existing classmate copies do not update automatically. New ChatGPT/Claude planning instructions require fresh per-session public-ID comparisons, approval before appending blank rows, and an explicit manual fallback. See [Reading & Semester Rollover](READING-AND-SEMESTER-ROLLOVER.md). This extension requires real-platform acceptance tests before being labeled cohort-tested.
+- **Pilot: closed for roadmap sequencing.** The owner reports successful independent end-to-end testing. Do not interpret this as measured classmate adoption or proof that every account/plan supports Sheets writes.
+- **Active priority: Spring 2027 semester rollover** (previously priority 6). Reuse the existing Hub, student Projects, and private Sheets; preserve historical records.
+- **Deferred until evidence of further classmate interest:** (previously priorities 2–5) self-service deadline-change approvals and Discord alerts, Cohort Tips & Resources, Student Deals & Benefits, and homepage reorganization. The owner has been able to publish verified corrections independently; continue that manual process in the meantime.
+- Do not enable Cloudflare intake, launch new notifications, or create public student accounts to complete rollover.
 
-## Priority roadmap
+## Now: Spring 2027 rollover
 
-| Priority | Initiative | What success looks like |
+| Sequence | Workstream | Acceptance criterion |
 | --- | --- | --- |
-| **1 (pilot underway)** | **Finish real-student onboarding and academic QA** | Two or three classmates follow a guide unaided, keep their Google Sheet private, and get a useful 7/14-day plan. Check upcoming 2–4 weeks against Canvas and verify mobile links, permissions and test edits. |
-| **2 (next build)** | **Deadline change approvals + optional Discord alerts** | A classmate submits a GitHub Issue; owner verifies an instructor change and approves a versioned assignment update with old/new dates and source note. Hub and AI-readable `data/changes.json` reflect the approved update; an opt-in **cohort** Discord channel posts one confirmed alert. |
-| **3** | **Cohort Tips & Resources knowledge base** | Students propose practical study tips, tools and links; owner reviews and publishes source-attributed, topic/course-tagged records for the website and AI. |
-| **4** | **Student Deals & Benefits** | A separate AI-readable listing includes offer link, eligibility, discount/benefit, checked-on and expiry dates, renewal caveats, and clear active/expired/unverified status. Members can propose deals for owner review. |
-| **5** | **Reorganize the homepage** | Order: **Get Started → Announcements & Discord → Tips & Resources → Student Deals → Academic Reference → Submit a Contribution**. Move dense class/reading/assignment lists lower, but keep public files and source-aware AI access. |
-| **6 (before Spring 2027)** | **Semester rollover** | Reuse this Hub/repository AND each student's existing private Project and Google Sheet. Import new syllabi, assignments, prep and course dates into existing canonical catalogs with stable IDs, refresh the blank starter for NEW students, preserve old terms, and let existing students approve missing-ID additions after a fresh per-session reconciliation (no background sync). |
+| **1. Source intake** | Collect current, student-authorized Spring syllabi, course schedules, assignments and prep instructions. | All new course offerings and the first upcoming class weekend are mapped; unknown or conflicting details explicitly flagged. No automated Canvas access. |
+| **2. Term-aware catalog** | Introduce stable `term_id` and course-offering identity where necessary; tag Fall records without changing IDs. | Active Spring term can be selected while older semesters, history, and private progress stay intact. |
+| **3. Assignment guidance and freshness** | Extend the import model for shareable summaries of assignment purpose/instructions, deliverables, grading criteria/weights, scope/exclusions, and source-specific dates. | AI can answer a grounded assignment question, distinguish absent from outdated information, and explain which sections were later removed. **Not implemented yet.** See [Semester Import](SEMESTER-IMPORT.md). |
+| **4. Calendar and public view** | Import Spring assignment/prep records and course-session mapping; add current-term/default filters, preserve history, and refresh any downloadable academic materials. | Upcoming and past views agree with the canonical JSON and the next class weekend's course-specific preparation. |
+| **5. Student tracker continuity** | Refresh the blank starter for new students; existing students approve a per-conversation missing-ID reconciliation. | Existing private statuses are not overwritten, no historical IDs are removed, and missing rows are appended with blank statuses only after authorization. No background sync claim. |
+| **6. QA and publication** | Check against current course guidance, run data/app tests, review changes, advance manifest revision, publish, and verify the live Hub. | Multiple test cases cover old/new term filtering, cancelled assignments, a revised grading/scope note, provenance dates, and one returning student's non-destructive private-sheet reconciliation. |
 
-## Submission and safety principles
+**First useful milestone:** correctly show the courses and preparation for the scheduled January 8–9, 2027 class weekend, with current sources and any unverified details clearly identified. That weekend's date is already in `data/program-calendar.json`; Spring course-session and assignment details still require import.
 
-- Use the [existing GitHub Issue form](../.github/ISSUE_TEMPLATE/proposal.yml) for change reports, useful resources and lessons during the pilot; it requires a GitHub account. Reports **never update approved records automatically**. Owner verifies official evidence and approves meaningful changes before publishing.
-- Later provide a no-GitHub submission form, but the existing Cloudflare queue stays **`INTAKE_ENABLED=false`** until private backup, access control, spam handling and recovery tests pass. Do not expose production keys or introduce automatic publishing.
-- An approved deadline update preserves the assignment ID, changes the exact date field (submission vs presentation), records previous/new values and revision in `data/changes.json`, and records unresolved credible conflicts in `data/open-alerts.json`. Student completion statuses remain in their own private Sheets.
-- A dedicated **cohort Discord alerts channel** is optional. Its secret must be separate from any operations/backup Discord webhook. Notify only for owner-approved significant changes; suppress duplicates and disclose delivery failures.
-- Publish only shareable cohort knowledge: no grades, roster, private progress, protected Canvas links, copyrighted readings, private professor messages or personal details without permission.
-- Deals must cite their official source, flag expired eligibility, and disclose possible subscription renewals. AI assistants should be able to read all approved public sections; a Project does not automatically watch for changes.
+## Deferred backlog (do not block rollover)
 
-## Codex workflow
+| Former priority | Initiative | Revisit when |
+| --- | --- | --- |
+| 2 | Self-service deadline-change approvals and optional cohort Discord alerts | More than owner-maintained corrections are needed or classmates request change submissions. |
+| 3 | Cohort Tips & Resources knowledge base | Students show interest in contributing and maintaining reusable study material. |
+| 4 | Student Deals & Benefits | There is demonstrated interest and a maintainer for expiring offers. |
+| 5 | Resource-first homepage reorganization | Classmate usage and feedback justify added navigation/content. |
 
-We are adopting **Codex Cloud for coding** while this EMBA ChatGPT Project remains the planning/review workspace. Connect the same GitHub repository using [Codex setup instructions](CODEX-SETUP.md). Codex reads root [AGENTS.md](../AGENTS.md), this roadmap and relevant docs. Build **one scoped feature at a time**, run tests, and create a PR for review. **Do not auto-merge, deploy, enable intake, or change production credentials.** No need to migrate conversation histories or grant Codex access to students' private Google Sheets.
+Maintain the existing GitHub Issue correction path and manual owner updates; reports never auto-publish. Keep `INTAKE_ENABLED=false`.
 
-**First candidate Codex task:** inspect and propose the smallest safe owner-approved deadline-change publication and Discord notification implementation, preserving the existing GitHub Issues path and disabled Cloudflare intake. Start with a read-only assessment, not production changes.
+## Assignment information policy for rollover
 
-## Later, only if proven useful
+The public catalog can contain **brief, factual, shareable** summaries of instructions, requirements, assessment/rubric criteria, point totals or weights, and scope changes. It must not mirror copyrighted/proprietary Canvas assignment text, reproduce restricted case content, expose instructor-private correspondence, or store anyone's personal grades. An assistant should be able to say **when each information category was last checked, against which safe source description, and what remains unverified**. The import/check process must distinguish an original source publication date from the date a human last reviewed that source; neither should be inferred from the Git commit date. See [Semester Import](SEMESTER-IMPORT.md).
 
-Automated course-change detection, non-GitHub user intake, course-resource search, recurring digests, more reviewers, and advanced semester import tooling. Avoid student accounts or central progress databases without a demonstrated need.
+Changed due dates, assessment scope, directions, and grading criteria should retain old/new values and review provenance in `data/changes.json`, with `knowledge_revision` advanced after approved publication. Do not assume the latest posted date implies other fields were rechecked. Academic integrity/AI-use restrictions remain governed by separate, source-checked `data/ai-policies.json`; missing information is unknown, not permission.
 
-**Historical implementation notes:** [Roadmap snapshot](ROADMAP-HISTORY-2026-10-17.md) · [Operations handoff](PROJECT-HANDOFF.md) · [Change approval process](CHANGE-PROCESS.md).
+## Operating and coding principles
+
+- `data/assignments.json`, `data/prep.json`, `data/program-calendar.json`, `data/changes.json`, and `data/manifest.json` remain the canonical public sources. Existing private `EMBA Personal Progress` Google Sheets hold student-confirmed status only.
+- Current Canvas, syllabus, and instructor instructions always supersede the unofficial Hub. Manually import metadata from materials a student is authorized to view; never scrape Canvas, publish tokens, or copy restricted originals to public GitHub.
+- Use [Reading & Semester Rollover](READING-AND-SEMESTER-ROLLOVER.md) for stable-ID reconciliation and [Semester Import](SEMESTER-IMPORT.md) for safe source extraction.
+- For coding, prefer small scoped PRs with validation and owner review. Do not automatically merge, deploy, enable intake, configure Discord secrets, or publish course requirements without owner authorization.
+- The prior platform decision remains: ChatGPT and Claude supported through tested workflows; Gemini not recommended. Students' actual connector permissions can vary. This roadmap's pilot closure does not mean all classmates use the Hub.
+
+## Historical reference
+
+[Archived roadmap](ROADMAP-HISTORY-2026-10-17.md) · [Operational handoff](PROJECT-HANDOFF.md) · [Change process](CHANGE-PROCESS.md) · [Architecture](ARCHITECTURE.md).

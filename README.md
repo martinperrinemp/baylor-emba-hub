@@ -1,8 +1,8 @@
 # Baylor EMBA Cohort Knowledge Hub
 
-## Current priorities and coding handoff (October 17, 2026)
+## Current priorities and coding handoff (December 19, 2026)
 
-Our active [cohort Hub roadmap](docs/ROADMAP.md) prioritizes finishing the live classmate pilot, owner-approved professor deadline changes with **opt-in cohort Discord alerts**, a reviewed **Tips & Resources** knowledge base, a sourced **Student Deals & Benefits** area, a resource-first homepage, and semester rollover. Historic milestone notes remain in [roadmap history](docs/ROADMAP-HISTORY-2026-10-17.md).
+Our active [cohort Hub roadmap](docs/ROADMAP.md) now prioritizes **Spring 2027 semester rollover**. The owner closed the pilot for roadmap sequencing after independent testing; adoption by classmates remains unknown. Self-service deadline reporting/Discord alerts, Tips & Resources, Student Deals & Benefits, and homepage reorganization are deferred pending interest. Rollover also includes designing **source-dated, shareable assignment instructions, grading/rubric summaries and scope changes** for grounded AI questions; this expanded import capability is **not implemented yet**. Historic milestone notes remain in [roadmap history](docs/ROADMAP-HISTORY-2026-10-17.md).
 
 We are moving implementation work to Codex Cloud using this **same GitHub repo**. Follow [Codex GitHub setup](docs/CODEX-SETUP.md) and the root [AGENTS.md](AGENTS.md); no new repository or migration of personal ChatGPT chats required. Codex will propose scoped PRs that the owner reviews before merge. Cloudflare intake remains paused; no cohort Discord webhook has yet been configured.
 

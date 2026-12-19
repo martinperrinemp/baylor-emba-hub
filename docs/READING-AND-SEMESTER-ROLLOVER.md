@@ -29,7 +29,7 @@ The public blank "COPY ME" tracker is a template, NOT a live synchronizer. New c
 
 This process is triggered by a **planning or explicit sync request**. Merely putting a URL in Project instructions does not run scheduled jobs or push Google Sheet changes. Google Drive/Sheets tools and per-account permissions may differ.
 
-- Get current active public assignments (exclude `record_status=superseded_aggregate`) and prep IDs.
+- Get current active public assignments (exclude `record_status=superseded_aggregate` and `record_status=cancelled`) and prep IDs.
 - Compare each source independently with matching private tab IDs. Detect new IDs, duplicate IDs and orphaned/historical IDs. Do not delete history.
 - Present a compact "new assignments" and "new readings" count and sample, with full list available, then **ask explicit permission** to insert missing items.
 - When authorized and supported, append only missing ID/title rows. Status and Last Updated remain empty. Never infer Not started for new items or reset existing statuses; never overwrite a known ID just because its title or date changed.
@@ -37,11 +37,11 @@ This process is triggered by a **planning or explicit sync request**. Merely put
 - If `Reading & Prep` tab is missing in an old personal Sheet, ask before creating it; populate from public prep IDs. If the AI cannot create sheets, the student can add a tab manually or copy the unfilled tab from the shared starter using Google's UI if that action is offered. Avoid copying anybody else's filled progress.
 - A new published due date with the **same** ID changes the AI's public plan, not the private status. Make approved date changes in `data/changes.json`, update `manifest.json` appropriately, and preserve review state and history.
 
-## Semester rollover (future work)
+## Semester rollover (active priority as of December 19, 2026; implementation still pending)
 
 - Extend public catalogs with a stable `term_id` (and course-offering identity where necessary); **do not migrate or rename existing IDs**. Fall 2026 records can be tagged without ID changes.
 - Append new term assignments to `data/assignments.json` and new prep to `data/prep.json`. Keep `data/program-calendar.json` class dates current. Terms are logical filters, not new student Sheets and not a second authoritative dataset.
-- Import new syllabi/Canvas assignment metadata into owner-reviewed draft changes, classify assignment vs prep vs class session, flag unclear dates/policies, and approve before publishing. Do not publish protected Canvas files or classmates' private data.
+- Import new syllabi/Canvas assignment metadata into owner-reviewed draft changes, classify assignment vs prep vs class session, flag unclear dates/policies, and approve before publishing. Add public-safe, source-dated assignment guidance (instructions, deliverables, grading/rubric summaries, scope/exclusions) as described in [Semester Import](SEMESTER-IMPORT.md). **This expanded guidance schema and its display/AI consumption are still to be built.** Do not publish protected Canvas files or classmates' private data.
 - After the public import, existing students ask their saved EMBA Planner to reconcile newly published IDs. New students copy the latest three-tab starter, which must also be regenerated from public catalogs when new terms are published (no static untracked second source).
 - Historical private rows and statuses remain intact through graduation; active-term planning filters by current term and still surfaces outstanding older items if the student wants them.
 
