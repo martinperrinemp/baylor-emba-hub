@@ -68,6 +68,36 @@
       "restricted_uses_captured": [],
       "disclosure_requirement_captured": "If AI is used, disclose its use on the opening slide.",
       "open_questions": "Recheck the exact scope of permitted assistance and presentation/slide submission instructions. This does not authorize AI use on other ENT, MGT or QBA assessments."
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-course-ai-policy",
+      "policy_scope": "course",
+      "verification_status": "verified",
+      "verified_permission": false,
+      "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+      "source_type": "syllabus",
+      "last_verified_at": "2026-12-20",
+      "title": "ACC 5305 — AI prohibited for assignments unless explicitly authorized",
+      "captured_guidance": "Assignments must be the student's own work; AI tools, including editing tools, may not assist any portion unless the instructor expressly permits the use. Unauthorized AI violates the course Honor Code policy. Exam materials must not be provided to AI; AI may not generate or verify exam answers. Administrative planning only is the assistant's conservative default, not instructor-confirmed permission for AI use.",
+      "allowed_uses_captured": [],
+      "restricted_uses_captured": [
+        "all ai use",
+        "AI assistance with completing or checking assignments",
+        "Uploading or entering exam materials in AI tools"
+      ],
+      "open_questions": "Any exception requires specific instructor guidance. No permission inferred for tutoring or assignment assistance.",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "syllabus",
+        "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
     }
   ],
   "guidance": "Unverified student-prepared summaries are ONLY leads to be confirmed. They are not permission to use AI. A useful AI tool is not automatically permitted for assessed coursework. Assignment-specific current instructor/Canvas rules supersede this catalog. Unlisted assignments, including all MGT and QBA work in this snapshot, have UNKNOWN AI-use permissions; never infer approval."
