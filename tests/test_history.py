@@ -15,7 +15,7 @@ class HistoryTests(unittest.TestCase):
             lambda d: d["changes"]["changes"][1].update(knowledge_revision=1),
             lambda d: d["changes"]["changes"][0]["prep_ids"].pop(),
             lambda d: d["changes"]["changes"][2].update(assignment_id="missing"),
-            lambda d: d["changes"]["changes"][-1]["related_field_changes"][0].update(
+            lambda d: d["changes"]["changes"][4]["related_field_changes"][0].update(
                 new_value="2026-12-11T23:59:00-06:00"),
         ):
             with self.subTest(edit=edit), self.assertRaises(AssertionError):
@@ -51,11 +51,12 @@ class HistoryTests(unittest.TestCase):
         review["last_checked_at"] = "2027-02-01"
         with self.assertRaises(AssertionError):
             check_transition(before, after)
-        event = dict(status="approved_by_enrolled_repository_maintainer", id="fiction-extension", knowledge_revision=6, date="2027-02-01",
+        revision = before["manifest"]["knowledge_revision"] + 1
+        event = dict(status="approved_by_enrolled_repository_maintainer", id="fiction-extension", knowledge_revision=revision, date="2027-02-01",
                      assignment_id=item["id"], field="submission_due_at",
                      old_value=old, new_value=item["submission_due_at"], **review)
         after["changes"]["changes"].append(event)
-        after["manifest"].update(knowledge_revision=6, last_approved_change_id=event["id"])
+        after["manifest"].update(knowledge_revision=revision, last_approved_change_id=event["id"])
         check_history(after)
         check_transition(before, after)
         event["old_value"] = None
@@ -75,11 +76,12 @@ class HistoryTests(unittest.TestCase):
         review["last_checked_at"] = "2027-02-01"
         old = item["guidance"]["scope"]
         item["guidance"]["scope"] = {"included": [], "excluded": ["Unit 1", "Unit 2"]}
-        event = dict(status="approved_by_enrolled_repository_maintainer", id="fiction-scope", knowledge_revision=6, date="2027-02-01",
+        revision = before["manifest"]["knowledge_revision"] + 1
+        event = dict(status="approved_by_enrolled_repository_maintainer", id="fiction-scope", knowledge_revision=revision, date="2027-02-01",
                      assignment_id=item["id"], field="guidance.scope",
                      old_value=old, new_value=item["guidance"]["scope"], **review)
         after["changes"]["changes"].append(event)
-        after["manifest"].update(knowledge_revision=6, last_approved_change_id=event["id"])
+        after["manifest"].update(knowledge_revision=revision, last_approved_change_id=event["id"])
         check_history(after)
         check_transition(before, after)
         event["source_reference"] = "Different evidence"
@@ -109,7 +111,8 @@ class HistoryTests(unittest.TestCase):
         field = "submission_due_at"
         review = assignment["field_reviews"]["dates"]
         amendments = []
-        for revision, day in ((6, 6), (7, 7)):
+        base_revision = before["manifest"]["knowledge_revision"]
+        for revision, day in enumerate((6, 7), start=base_revision + 1):
             review["last_checked_at"] = f"2026-02-0{day}"
             date = f"2027-03-0{day}T23:59:00-06:00"
             amendments.append(dict(
@@ -120,7 +123,7 @@ class HistoryTests(unittest.TestCase):
             ))
             assignment[field] = date
         after["changes"]["changes"].extend(amendments)
-        after["manifest"].update(knowledge_revision=7, last_approved_change_id=amendments[-1]["id"])
+        after["manifest"].update(knowledge_revision=revision, last_approved_change_id=amendments[-1]["id"])
         self.assertTrue(validate_catalog(lambda data: data.update(after)))
         check_transition(before, after)
         for index, key, message in ((0, "old_value", "Incorrect prior value"),
@@ -128,7 +131,7 @@ class HistoryTests(unittest.TestCase):
                                     (1, "new_value", "Incorrect updated value"),
                                     (1, "source_reference", "Change lacks matching evidence")):
             bad = deepcopy(after)
-            bad["changes"]["changes"][5 + index][key] = "mismatch"
+            bad["changes"]["changes"][base_revision + index][key] = "mismatch"
             with self.subTest(index=index, key=key), self.assertRaisesRegex(AssertionError, message):
                 check_transition(before, bad)
 
@@ -140,8 +143,10 @@ class HistoryTests(unittest.TestCase):
         field = "submission_due_at"
         review = assignment["field_reviews"]["dates"]
         original = assignment[field]
-        for revision, value in ((6, "2027-03-06T23:59:00-06:00"), (7, original)):
-            review["last_checked_at"] = f"2026-02-0{revision}"
+        values = ("2027-03-06T23:59:00-06:00", original)
+        for offset, value in enumerate(values, start=1):
+            revision = before["manifest"]["knowledge_revision"] + offset
+            review["last_checked_at"] = f"2026-02-0{offset + 5}"
             event = dict(
                 id=f"fiction-round-trip-{revision}", knowledge_revision=revision,
                 date=review["last_checked_at"], status="approved_by_enrolled_repository_maintainer",
@@ -150,7 +155,7 @@ class HistoryTests(unittest.TestCase):
             )
             after["changes"]["changes"].append(event)
             assignment[field] = value
-        after["manifest"].update(knowledge_revision=7, last_approved_change_id=event["id"])
+        after["manifest"].update(knowledge_revision=revision, last_approved_change_id=event["id"])
         self.assertTrue(validate_catalog(lambda data: data.update(after)))
         check_transition(before, after)
         # Both final values now equal the base. The last event must still agree with the review.

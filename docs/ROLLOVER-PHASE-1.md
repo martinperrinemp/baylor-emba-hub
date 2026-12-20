@@ -4,7 +4,7 @@
 
 ## Catalog and safety checks
 
-- `data/terms.json` lists all five trimesters. Fall 2026 stays active until an owner-approved import. Unknown boundaries stay null. Spring 2028 is the expected graduation term.
+- `data/terms.json` lists all five trimesters. The checked-in registry keeps Fall 2026 active. An approved import can advance to the next trimester with a matching activation event. Unknown boundaries stay null. Spring 2028 is the expected graduation term.
 - The initial migration adds term and offering IDs to 58 assignments, 104 prep entries and three provisional policies. The PR comparison permits only additive identity tags on those records. Revision 5, cancellations and old dates stay intact. Three superseded aggregates have date-only values. Their exact historical IDs and dates are the only exceptions to Chicago timestamps.
 - The validator checks all ten Worker snapshots for sensitive fields, links and the 256,000-byte limit. The Worker also bounds streamed bytes and validates the basic registry shape. Reads always target approved data on main. A missing upstream registry produces a non-cacheable 502 until publication.
 - Machine checks cannot establish ownership, copyright, personal context or the meaning of free text. Review public-safe paraphrases **before pushing**. Keep originals, private progress and credentials out of the branch. Existing public prep link forms and the single unchanged, unverified template candidate are the only link exceptions.
@@ -40,4 +40,4 @@ node --check cloudflare/src/public.mjs
 (cd cloudflare && npm test && npm run check)
 ```
 
-The fictional fixtures exercise the complete validator. No real Spring content is bundled. The three inherited guide checks are tracked independently in #22. The Active/Previous interface, starter regeneration, actual source review and publication are later work.
+The fictional fixtures exercise the complete validator. No real Spring content is bundled. The three inherited guide checks are tracked independently in #22. Student assistants select active and historical records from the registry. Course sessions use the existing calendar feed. See the [manual import runbook](SEMESTER-IMPORT.md) for staging, source review and activation.

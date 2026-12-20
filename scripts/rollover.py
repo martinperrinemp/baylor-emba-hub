@@ -81,8 +81,10 @@ def check_terms(catalog):
             graduation.append(tid)
     assert active == [catalog.get("active_term_id")], "Exactly one active trimester"
     assert tuple(t["id"] for t in terms) == TERMS and graduation == [TERMS[-1]]
-    assert active == [TERMS[0]] and all(t["status"] == "planned" for t in terms[1:]), \
-        "Phase 1 cannot activate a future term"
+    current = TERMS.index(active[0])
+    assert [t["status"] for t in terms] == (
+        ["previous"] * current + ["active"] + ["planned"] * (len(TERMS) - current - 1)
+    ), "Term statuses must follow the active trimester"
     return ids
 
 
@@ -362,6 +364,44 @@ def _resolve(assignment, relevant):
             "allowed_uses": sorted(permitted), "verified_permission": bool(permitted)}
 
 
+def check_course_sessions(calendar, ids):
+    # The original Fall schedule stays in place for older clients.
+    sessions = {}
+    for session in calendar["fall_2026_sessions"]:
+        assert session["id"] not in sessions, "Duplicate class session"
+        sessions[session["id"]] = dict(session, term_id=TERMS[0])
+    rows = calendar.get("course_sessions", [])
+    assert isinstance(rows, list), "Expected an array of course sessions"
+    for session in rows:
+        assert isinstance(session, dict)
+        assert set(session) == {"id", "term_id", "course_id", "course_offering_id", "date",
+                                "start_time", "end_time", "field_review"}, "Invalid course session fields"
+        check_link(session, ids)
+        assert re.fullmatch(r"[a-z0-9][a-z0-9-]*", session["id"]) and session["id"] not in sessions
+        assert session["date"], "Missing course session date"
+        check_date(session["date"])
+        for key in ("start_time", "end_time"):
+            value = session[key]
+            assert value is None or re.fullmatch(r"(?:[01][0-9]|2[0-3]):[0-5][0-9]", value)
+        if session["start_time"] and session["end_time"]:
+            assert session["start_time"] < session["end_time"], "Invalid session time range"
+        check_review(session["field_review"])
+        sessions[session["id"]] = session
+    return sessions
+
+
+def check_term_activations(data, sessions):
+    active = TERMS.index(data["terms"]["active_term_id"])
+    recorded = [event for event in data["changes"]["changes"] if event.get("change_type") == "term_activation"]
+    assert len(recorded) == active, "Term activation requires an approved import event"
+    for previous, current, event in zip(TERMS, TERMS[1:], recorded):
+        assert event.get("status") == "approved_by_enrolled_repository_maintainer"
+        assert (event.get("old_value"), event.get("new_value")) == (previous, current), "Invalid term transition"
+        assert any(a["term_id"] == current and a.get("record_status") not in {"cancelled", "superseded_aggregate"}
+                   for a in data["assignments"]["records"]), "Activated term has no active assignments"
+        assert any(s["term_id"] == current for s in sessions.values()), "Activated term has no course sessions"
+
+
 def check_rollover(data):
     ids = check_terms(data["terms"])
     assert data["assignments"]["timezone"] == data["prep"]["timezone"] == "America/Chicago"
@@ -372,15 +412,17 @@ def check_rollover(data):
     readings = {p["id"]: p for p in prep}
     rules = {p["id"]: p for p in policies}
     assert len(index) == len(assignments) and len(readings) == len(prep) and len(rules) == len(policies)
-    fall_sessions = data["program-calendar"]["fall_2026_sessions"]
-    sessions = {s["id"]: s for s in fall_sessions}
-    assert len(sessions) == len(fall_sessions), "Duplicate class session"
+    calendar = data["program-calendar"]
+    assert calendar["timezone"] == "America/Chicago"
+    sessions = check_course_sessions(calendar, ids)
+    check_term_activations(data, sessions)
     for p in prep:
         check_link(p, ids)
         if "class_session_id" in p:
             session = sessions.get(p["class_session_id"])
-            assert session and p["term_id"] == TERMS[0] and p["course_id"] == session["course_id"]
-            assert p["due_or_discuss_date"] == session["date"]
+            assert session and p["term_id"] == session["term_id"] and p["course_id"] == session["course_id"]
+            if p["date_meaning"] == "class_session_discussion_date_only_NOT_a_canvas_submission_deadline":
+                assert p["due_or_discuss_date"] == session["date"]
         for aid in p.get("assignment_ids", []):
             assert aid in index and same_offering(p, index[aid])
     course_rules = [p for p in policies if p["policy_scope"] == "course"]

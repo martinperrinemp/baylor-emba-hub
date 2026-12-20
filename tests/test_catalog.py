@@ -30,6 +30,9 @@ class CatalogTests(unittest.TestCase):
             registry["active_term_id"] = "2027-spring"
             registry["terms"][0]["status"] = "previous"
             registry["terms"][1]["status"] = "active"
+            data["changes"]["changes"] = [
+                event for event in data["changes"]["changes"] if event.get("change_type") != "term_activation"
+            ]
         with self.assertRaises(AssertionError):
             validate_catalog(activate)
 

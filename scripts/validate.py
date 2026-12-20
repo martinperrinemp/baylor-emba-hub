@@ -26,7 +26,7 @@ ENVELOPES = {
     "changes": "changes",
     "open-alerts": "alerts",
     "program-calendar": ("timezone source_priority calendar_last_transcribed general_class_times class_dates "
-                         "key_events payment_dates fall_2026_sessions residency_sessions other_sessions notes"),
+                         "key_events payment_dates fall_2026_sessions course_sessions residency_sessions other_sessions notes"),
     "terms": "program period_type active_term_id notes terms",
 }
 FILES = tuple(ENVELOPES)

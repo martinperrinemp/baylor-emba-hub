@@ -1,5 +1,16 @@
 # Project handoff and build checklist
 
+## Current handoff — AI-first Spring release
+
+- **Academic authority.** Canvas, current syllabi, and instructor guidance govern official coursework.
+- **Shared source.** GitHub holds public-safe academic metadata, source reviews, and append-only revisions.
+- **Student workflow.** ChatGPT or Claude reads the shared feeds and helps with date ranges, grading stakes, class-weekend preparation, and study planning. Personal progress and calendars stay in student-owned services.
+- **Website.** Use it for AI setup and instruction updates, cohort resources and tools, class weekends, travel, and an optional simple upcoming list sourced from GitHub.
+
+Begin with the [manual Spring import runbook](SEMESTER-IMPORT.md) and use the [current assistant instructions](../cloudflare/public/downloads/EMBA-Agent-Instructions.txt). The owner supplies authorized sources, reviews the public-safe records, and is the initial user through their normal EMBA routine. Keep Spring activation tied to an explicitly approved import and keep the baseline guide CI repair in PR #22 separate.
+
+The sections below record earlier milestones and decisions. The [roadmap](ROADMAP.md) governs current work.
+
 ## October 17: AI-first cohort resource center and Codex adoption
 
 Owner approved the revised [active roadmap](ROADMAP.md): (1) finish classmate onboarding pilot, (2) owner-reviewed deadline updates with opt-in separate cohort Discord alerts, (3) crowd-sourced, reviewer-approved Tips & Resources knowledge base, (4) sourced time-sensitive Student Deals & Benefits directory, (5) promote those modules above the detailed academic reference on the homepage, and (6) repeatable semester rollover. The previous long roadmap is preserved in [history](ROADMAP-HISTORY-2026-10-17.md).
