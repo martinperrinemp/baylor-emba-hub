@@ -1,5 +1,6 @@
 """Regression tests: fictional Spring coursework only; no real imported Spring records."""
 import copy
+from datetime import date, timedelta
 import json
 import sys
 import unittest
@@ -14,7 +15,7 @@ from validate import validate
 def source(status="verified", basis="owner_verified_against_supplied_materials"):
     return dict(verification_status=status, review_basis=basis, source_type="syllabus",
                 source_reference="Fictional course source checked against provided material",
-                source_issued_at="2027-01-01", last_checked_at="2027-01-02", effective_at=None)
+                source_issued_at="2026-01-01", last_checked_at="2026-01-02", effective_at=None)
 
 
 def row():
@@ -28,7 +29,7 @@ def row():
                     grading=dict(total_points=100, course_weight_percent=15,
                                  course_weight_basis="explicit", weight_formula=None,
                                  criteria=[dict(label="Analysis", points=60, percent_of_assignment=60)]),
-                    restrictions=["No unauthorized AI drafting"],
+                    restrictions=["Writing assessed papers"],
                     scope=dict(included=["Unit 1"], excluded=["Unit 2"])),
                 field_reviews={k: source() for k in (
                     "dates", "instructions", "deliverables", "grading", "restrictions", "scope")})
@@ -39,7 +40,8 @@ def policy(scope="course", status="verified"):
              term_id="2027-spring", course_offering_id="fiction-101-2027-spring",
              policy_scope=scope, verification_status=status,
              verified_permission=(status == "verified"),
-             source_reference="Fictional syllabus AI rule",
+             source_reference=source()["source_reference"],
+             valid_through=(date.today() + timedelta(days=10)).isoformat(),
              allowed_uses_captured=["Brainstorming"],
              restricted_uses_captured=["Writing assessed papers"],
              field_review=source() if status == "verified" else source(status, "student_reported"))
@@ -116,9 +118,9 @@ class RolloverTests(unittest.TestCase):
 
     def test_updated_deadline_does_not_update_rubric_date(self):
         a = row()
-        a["field_reviews"]["dates"]["last_checked_at"] = "2027-02-01"
+        a["field_reviews"]["dates"]["last_checked_at"] = "2026-02-01"
         check_assignment(a, self.ids)
-        self.assertEqual(a["field_reviews"]["grading"]["last_checked_at"], "2027-01-02")
+        self.assertEqual(a["field_reviews"]["grading"]["last_checked_at"], "2026-01-02")
 
     def test_grading_percentages_and_formula_require_evidence(self):
         a = row()
@@ -130,7 +132,8 @@ class RolloverTests(unittest.TestCase):
         g["course_weight_basis"] = "derived_estimate"
         with self.assertRaises(AssertionError):
             check_assignment(a, self.ids)
-        g["weight_formula"] = "Category weight divided by equal assignments"
+        g["weight_formula"] = "36 / 3"
+        g["weight_assumptions"] = "Three equally weighted papers, no drops"
         check_assignment(a, self.ids)
         g["course_weight_percent"] = 150
         with self.assertRaises(AssertionError):

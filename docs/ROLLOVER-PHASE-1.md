@@ -1,28 +1,43 @@
-# Phase 1 — Trimester schema and source-aware assignment guidance
+# Phase 1 — trimester schema and assignment guidance
 
-**Status:** Draft PR only. No new Spring coursework, merge, or deployment.
+**Draft on hold for review.** This implements the [rollover design](ROLLOVER-IMPLEMENTATION-DECISIONS.md) on the documentation branch of #19. No Spring publication, Canvas connection, intake change or deployment.
 
-## Built
+## Catalog and safety checks
 
-- data/terms.json lists all five Class of 2028 trimesters. Fall 2026 remains the active **catalog** until a later owner-approved Spring import. Start/end dates are null until supplied and verified; Spring 2028 is the expected graduation term, not a confirmed ceremony date.
-- **Additive metadata only**: term_id and course_offering_id tag the existing 58 Fall assignments, 104 prep entries, and 3 historical AI policies. All original assignment IDs, dates, text, cancellations and revision 5 remain unchanged. No student-specific progress is stored.
-- The assignment schema defines optional public-safe instructions, deliverables, grading criteria/points, percentage of course grade (explicit/derived estimate/not provided), restrictions, and exam scope. Each independently changeable category has its own source issue date, human check date, effective date, verification status and review basis.
-- scripts/rollover.py validates term/offering links, privacy, individual source checks and weights; it also provides a **conservative** course-level AI policy fallback and exact structured permission/prohibition conflict detection. It cannot resolve free-text policy ambiguity without human review.
-- The read-only public API allowlist includes terms.json for future use. The current web dashboard is unchanged in this phase.
-- tests/test_rollover.py covers regression behavior and hypothetical Spring assignments, never real Spring coursework.
+- `data/terms.json` lists all five trimesters. Fall 2026 stays active until an owner-approved import. Unknown boundaries stay null. Spring 2028 is the expected graduation term.
+- The initial migration adds term and offering IDs to 58 assignments, 104 prep entries and three provisional policies. The PR comparison permits only additive identity tags on those records. Revision 5, cancellations and old dates stay intact. Three superseded aggregates have date-only values. Their exact historical IDs and dates are the only exceptions to Chicago timestamps.
+- The validator checks all ten Worker snapshots for sensitive fields, links and the 256,000-byte limit. The Worker also bounds streamed bytes and validates the basic registry shape. Reads always target approved data on main. A missing upstream registry produces a non-cacheable 502 until publication.
+- Machine checks cannot establish ownership, copyright, personal context or the meaning of free text. Review public-safe paraphrases **before pushing**. Keep originals, private progress and credentials out of the branch. Existing public prep link forms and the single unchanged, unverified template candidate are the only link exceptions.
+- Draft 2020-12 schemas cover the registry and assignment, prep and AI policy records. Python adds cross-record, evidence and safety rules. Use uppercase course codes and the lower-case hyphenated code plus term for each offering. Assignment `prep_ids`, prep `assignment_ids`, replacement and policy links must resolve within the offering. Existing class session links must match the Fall schedule.
 
-## Intentionally pending
+## Evidence and changes
 
-- Courses Active/Previous interface and new-student starter regeneration.
-- Spring 2027 academic materials; owner review **against supplied sources**, not live Canvas.
-- Change-history publication for future revised rubrics/scope; existing change history is preserved.
-- Any activation of Spring, merge, or Cloudflare deployment.
+Supply separate `field_reviews` for dates, instructions, deliverables, grading, restrictions, scope and linked AI policies when present. An owner's actual comparison against supplied materials is an attestation. It never proves current Canvas content. Unknown dates stay null. A source issue date cannot follow the human check. A future effective date can record a pending change.
 
-## Check locally
+An explicit course weight comes from the source. A derived estimate needs `weight_formula`, `weight_assumptions` and checked grading evidence. Review the formula and its applicability manually. Use `not_provided` with null percentage and formula for unreliable or missing weights. Partial criteria are allowed within the known totals.
 
-    python scripts/validate.py
-    python -m unittest discover -s tests -v
-    node --test cloudflare/test/*.test.mjs
-    node --check cloudflare/src/public.mjs
+The PR base comparison protects published IDs and append-only history. Later deadline and guidance edits need old/new events matching the relevant field review. A separate recheck of an unchanged rubric needs a `field_reviews.grading` event. Changes to existing prep, policy and other unmodeled fields remain blocked pending a reviewed amendment model. This phase does not implement an importer or approve records.
 
-Existing GitHub Actions PR validation runs the Python and Node tests. Changes in this stacked draft PR are relative to the documentation branch from PR #19, not yet merged into main. No knowledge revision is advanced merely by staging code.
+## AI permissions
+
+Course policies omit `assignment_id`. Assignment policies require it. Resolve via `resolve_ai_policy` at use time. A stored flag describes one source only. Check the returned `allowed_uses` for the specific activity. Never use it to authorize writing assessed work.
+
+- Use assignment-specific evidence first, with course fallback. Apply all relevant restrictions in either direction and within each scope. Only the intersection of explicitly allowed uses can pass. Missing, stale, unchecked, conflicted or ambiguous evidence calls for human verification.
+- A positive flag needs a matching verified `field_review`, source reference, actual check date and an explicit, evidence-backed `valid_through` date inclusive in Chicago. Never invent an expiry or extend it from a deadline change. Absent a supported validity window, leave the flag false. Review expired grants before publication.
+- The controlled uses are brainstorming, editing, research, image generation and slide generation. Restrictions also recognize writing assessed papers and all AI use. Unclassified restrictions, narrative policy conditions and unanswered questions cannot confer permission. Keep such evidence with a false flag and ask the instructor. A human must resolve ambiguity before any grant.
+
+## Reproduce
+
+Use Python 3.12 in an isolated environment and Node 22. Replace the example base with the local Git revision under review when needed.
+
+```sh
+python -m pip install -r requirements-validation.txt
+python scripts/validate.py
+python scripts/validate.py --base-ref 4e0bfdf
+python -m unittest discover -s tests -v
+node --test cloudflare/test/*.test.mjs
+node --check cloudflare/src/public.mjs
+(cd cloudflare && npm test && npm run check)
+```
+
+The fictional fixtures exercise the complete validator. No real Spring content is bundled. The three inherited guide checks are tracked independently in #22. The Active/Previous interface, starter regeneration, actual source review and publication are later work.

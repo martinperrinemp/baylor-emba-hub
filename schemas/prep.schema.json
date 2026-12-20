@@ -30,7 +30,8 @@
       "pattern": "^[a-z0-9-]+$"
     },
     "module": {
-      "type": "string"
+      "type": "string",
+      "pattern": "\\S"
     },
     "title": {
       "type": "string",
@@ -44,7 +45,10 @@
       "format": "date"
     },
     "date_meaning": {
-      "type": "string"
+      "enum": [
+        "preparation_or_discussion_date_from_original_tracker_not_necessarily_a_submission_deadline",
+        "class_session_discussion_date_only_NOT_a_canvas_submission_deadline"
+      ]
     },
     "verification_status": {
       "enum": [
@@ -52,6 +56,65 @@
         "needs_verification",
         "conflicted"
       ]
+    },
+    "prep_type": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "needed_for": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "required_status": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "source_reference": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "class_session_id": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "module_session_source": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "source_note": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "last_verified_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "external_resource_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "external_link_review_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "title_may_be_incomplete": {
+      "type": "boolean"
+    },
+    "assignment_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      }
     }
-  }
+  },
+  "additionalProperties": false
 }

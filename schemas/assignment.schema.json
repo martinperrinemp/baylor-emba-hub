@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "EMBA shared assignment record (Phase 1)",
   "type": "object",
-  "additionalProperties": true,
+  "additionalProperties": false,
   "required": [
     "id",
     "course_id",
@@ -64,11 +64,20 @@
       "format": "date-time"
     },
     "official_due_at": {
-      "type": [
-        "string",
-        "null"
+      "anyOf": [
+        {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        {
+          "type": "string",
+          "format": "date"
+        }
       ],
-      "format": "date-time"
+      "$comment": "Date only is limited in Python to the three historical superseded aggregates."
     },
     "verification_status": {
       "enum": [
@@ -99,10 +108,8 @@
       "additionalProperties": false,
       "properties": {
         "instructions_summary": {
-          "type": [
-            "string",
-            "null"
-          ]
+          "type": "string",
+          "pattern": "\\S"
         },
         "deliverables": {
           "type": "array",
@@ -182,8 +189,69 @@
                   }
                 }
               }
+            },
+            "weight_assumptions": {
+              "type": "string",
+              "pattern": "\\S"
             }
-          }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "course_weight_basis": {
+                    "const": "derived_estimate"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "weight_assumptions"
+                ],
+                "properties": {
+                  "weight_formula": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  }
+                }
+              },
+              "else": {
+                "not": {
+                  "required": [
+                    "weight_assumptions"
+                  ]
+                },
+                "properties": {
+                  "weight_formula": {
+                    "type": "null"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "course_weight_basis": {
+                    "const": "not_provided"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "course_weight_percent": {
+                    "type": "null"
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "course_weight_percent": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          ]
         },
         "restrictions": {
           "type": "array",
@@ -219,448 +287,128 @@
       "additionalProperties": false,
       "properties": {
         "dates": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "verification_status",
-            "review_basis",
-            "source_type",
-            "source_reference",
-            "source_issued_at",
-            "last_checked_at",
-            "effective_at"
-          ],
-          "properties": {
-            "verification_status": {
-              "enum": [
-                "verified",
-                "needs_verification",
-                "conflicted"
-              ]
-            },
-            "review_basis": {
-              "enum": [
-                "owner_verified_against_supplied_materials",
-                "independently_reviewed_public_source",
-                "student_reported",
-                "not_checked"
-              ]
-            },
-            "source_type": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "source_reference": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "source_issued_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            },
-            "last_checked_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            },
-            "effective_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            }
-          }
+          "$ref": "#/$defs/review"
         },
         "instructions": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "verification_status",
-            "review_basis",
-            "source_type",
-            "source_reference",
-            "source_issued_at",
-            "last_checked_at",
-            "effective_at"
-          ],
-          "properties": {
-            "verification_status": {
-              "enum": [
-                "verified",
-                "needs_verification",
-                "conflicted"
-              ]
-            },
-            "review_basis": {
-              "enum": [
-                "owner_verified_against_supplied_materials",
-                "independently_reviewed_public_source",
-                "student_reported",
-                "not_checked"
-              ]
-            },
-            "source_type": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "source_reference": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "source_issued_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            },
-            "last_checked_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            },
-            "effective_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            }
-          }
+          "$ref": "#/$defs/review"
         },
         "deliverables": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "verification_status",
-            "review_basis",
-            "source_type",
-            "source_reference",
-            "source_issued_at",
-            "last_checked_at",
-            "effective_at"
-          ],
-          "properties": {
-            "verification_status": {
-              "enum": [
-                "verified",
-                "needs_verification",
-                "conflicted"
-              ]
-            },
-            "review_basis": {
-              "enum": [
-                "owner_verified_against_supplied_materials",
-                "independently_reviewed_public_source",
-                "student_reported",
-                "not_checked"
-              ]
-            },
-            "source_type": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "source_reference": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "source_issued_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            },
-            "last_checked_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            },
-            "effective_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            }
-          }
+          "$ref": "#/$defs/review"
         },
         "grading": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "verification_status",
-            "review_basis",
-            "source_type",
-            "source_reference",
-            "source_issued_at",
-            "last_checked_at",
-            "effective_at"
-          ],
-          "properties": {
-            "verification_status": {
-              "enum": [
-                "verified",
-                "needs_verification",
-                "conflicted"
-              ]
-            },
-            "review_basis": {
-              "enum": [
-                "owner_verified_against_supplied_materials",
-                "independently_reviewed_public_source",
-                "student_reported",
-                "not_checked"
-              ]
-            },
-            "source_type": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "source_reference": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "source_issued_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            },
-            "last_checked_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            },
-            "effective_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            }
-          }
+          "$ref": "#/$defs/review"
         },
         "restrictions": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "verification_status",
-            "review_basis",
-            "source_type",
-            "source_reference",
-            "source_issued_at",
-            "last_checked_at",
-            "effective_at"
-          ],
-          "properties": {
-            "verification_status": {
-              "enum": [
-                "verified",
-                "needs_verification",
-                "conflicted"
-              ]
-            },
-            "review_basis": {
-              "enum": [
-                "owner_verified_against_supplied_materials",
-                "independently_reviewed_public_source",
-                "student_reported",
-                "not_checked"
-              ]
-            },
-            "source_type": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "source_reference": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "source_issued_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            },
-            "last_checked_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            },
-            "effective_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            }
-          }
+          "$ref": "#/$defs/review"
         },
         "scope": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "verification_status",
-            "review_basis",
-            "source_type",
-            "source_reference",
-            "source_issued_at",
-            "last_checked_at",
-            "effective_at"
-          ],
-          "properties": {
-            "verification_status": {
-              "enum": [
-                "verified",
-                "needs_verification",
-                "conflicted"
-              ]
-            },
-            "review_basis": {
-              "enum": [
-                "owner_verified_against_supplied_materials",
-                "independently_reviewed_public_source",
-                "student_reported",
-                "not_checked"
-              ]
-            },
-            "source_type": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "source_reference": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "source_issued_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            },
-            "last_checked_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            },
-            "effective_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            }
-          }
+          "$ref": "#/$defs/review"
         },
         "ai_use": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "verification_status",
-            "review_basis",
-            "source_type",
-            "source_reference",
-            "source_issued_at",
-            "last_checked_at",
-            "effective_at"
-          ],
-          "properties": {
-            "verification_status": {
-              "enum": [
-                "verified",
-                "needs_verification",
-                "conflicted"
-              ]
-            },
-            "review_basis": {
-              "enum": [
-                "owner_verified_against_supplied_materials",
-                "independently_reviewed_public_source",
-                "student_reported",
-                "not_checked"
-              ]
-            },
-            "source_type": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "source_reference": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "source_issued_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            },
-            "last_checked_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            },
-            "effective_at": {
-              "type": [
-                "string",
-                "null"
-              ],
-              "format": "date"
-            }
-          }
+          "$ref": "#/$defs/review"
         }
+      }
+    },
+    "note": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "cancellation_note": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "student_action_required": {
+      "type": "boolean"
+    },
+    "superseded_by": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "ai_policy_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "prep_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
       }
     }
   },
-  "$comment": "Source-reviewed metadata, not copyrighted Canvas text. Machine validation also enforces cross-file term/offering links, review-evidence requirements, and privacy. No personal grades/status."
+  "$comment": "Source-reviewed metadata, not copyrighted Canvas text. Machine validation also enforces cross-file term/offering links, review-evidence requirements, and privacy. No personal grades/status.",
+  "$defs": {
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verification_status",
+        "review_basis",
+        "source_type",
+        "source_reference",
+        "source_issued_at",
+        "last_checked_at",
+        "effective_at"
+      ],
+      "properties": {
+        "verification_status": {
+          "enum": [
+            "verified",
+            "needs_verification",
+            "conflicted"
+          ]
+        },
+        "review_basis": {
+          "enum": [
+            "owner_verified_against_supplied_materials",
+            "independently_reviewed_public_source",
+            "student_reported",
+            "not_checked"
+          ]
+        },
+        "source_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_reference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_issued_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "last_checked_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "effective_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      }
+    }
+  }
 }

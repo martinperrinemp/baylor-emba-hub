@@ -30,7 +30,8 @@
       "pattern": "^[a-z0-9-]+$"
     },
     "assignment_id": {
-      "type": "string"
+      "type": "string",
+      "pattern": "\\S"
     },
     "policy_scope": {
       "enum": [
@@ -50,18 +51,22 @@
     },
     "source_reference": {
       "type": "string",
-      "minLength": 1
+      "pattern": "\\S"
     },
     "allowed_uses_captured": {
       "type": "array",
+      "uniqueItems": true,
       "items": {
-        "type": "string"
+        "type": "string",
+        "pattern": "\\S"
       }
     },
     "restricted_uses_captured": {
       "type": "array",
+      "uniqueItems": true,
       "items": {
-        "type": "string"
+        "type": "string",
+        "pattern": "\\S"
       }
     },
     "field_review": {
@@ -126,7 +131,129 @@
           "format": "date"
         }
       }
+    },
+    "source_type": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "title": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "captured_guidance": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "disclosure_requirement_captured": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "open_questions": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "valid_through": {
+      "type": "string",
+      "format": "date"
+    },
+    "last_verified_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
     }
   },
-  "$comment": "Course policies intentionally omit assignment_id; assignment policies must reference a matching record. Unverified policies cannot grant AI permission."
+  "$comment": "Python additionally checks scope links, evidence agreement, applicability dates and conflicts across records. Treat ambiguous uses as requiring human review.",
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "policy_scope": {
+            "const": "assignment"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "assignment_id"
+        ]
+      },
+      "else": {
+        "not": {
+          "required": [
+            "assignment_id"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "term_id": {
+            "const": "2026-fall"
+          },
+          "verification_status": {
+            "const": "needs_verification"
+          }
+        }
+      },
+      "else": {
+        "required": [
+          "field_review"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "verified_permission": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "field_review",
+          "valid_through",
+          "allowed_uses_captured",
+          "restricted_uses_captured"
+        ],
+        "properties": {
+          "verification_status": {
+            "const": "verified"
+          },
+          "allowed_uses_captured": {
+            "minItems": 1
+          },
+          "field_review": {
+            "properties": {
+              "verification_status": {
+                "const": "verified"
+              },
+              "review_basis": {
+                "enum": [
+                  "owner_verified_against_supplied_materials",
+                  "independently_reviewed_public_source"
+                ]
+              },
+              "last_checked_at": {
+                "type": "string",
+                "format": "date"
+              },
+              "source_reference": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "source_type": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
 }
