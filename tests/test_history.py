@@ -131,3 +131,29 @@ class HistoryTests(unittest.TestCase):
             bad["changes"]["changes"][5 + index][key] = "mismatch"
             with self.subTest(index=index, key=key), self.assertRaisesRegex(AssertionError, message):
                 check_transition(before, bad)
+
+    def test_round_trip_amendment_checks_final_date_evidence(self):
+        before = catalog()
+        before["assignments"]["records"].append(row())
+        after = deepcopy(before)
+        assignment = after["assignments"]["records"][-1]
+        field = "submission_due_at"
+        review = assignment["field_reviews"]["dates"]
+        original = assignment[field]
+        for revision, value in ((6, "2027-03-06T23:59:00-06:00"), (7, original)):
+            review["last_checked_at"] = f"2026-02-0{revision}"
+            event = dict(
+                id=f"fiction-round-trip-{revision}", knowledge_revision=revision,
+                date=review["last_checked_at"], status="approved_by_enrolled_repository_maintainer",
+                assignment_id=assignment["id"], field=field,
+                old_value=assignment[field], new_value=value, **review,
+            )
+            after["changes"]["changes"].append(event)
+            assignment[field] = value
+        after["manifest"].update(knowledge_revision=7, last_approved_change_id=event["id"])
+        self.assertTrue(validate_catalog(lambda data: data.update(after)))
+        check_transition(before, after)
+        # Both final values now equal the base. The last event must still agree with the review.
+        review["last_checked_at"] = before["assignments"]["records"][-1]["field_reviews"]["dates"]["last_checked_at"]
+        with self.assertRaisesRegex(AssertionError, "Change lacks matching evidence"):
+            check_transition(before, after)

@@ -74,7 +74,7 @@ def check_history(data):
 def _check_assignment_edits(old, new, events):
     supported_reviews = defaultdict(list)
     for field, group in REVIEW_GROUPS.items():
-        if _value(old, field) == _value(new, field):
+        if field not in events and _value(old, field) == _value(new, field):
             continue
         assert field in events, f"Missing change for {field}"
         event = events[field][-1]
