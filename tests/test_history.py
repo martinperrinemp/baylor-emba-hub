@@ -100,3 +100,34 @@ class HistoryTests(unittest.TestCase):
             after[name][group][0][field] = "changed"
             with self.assertRaises(AssertionError):
                 check_transition(before, after)
+
+    def test_deadline_amendments_chain_from_base_to_current(self):
+        before = catalog()
+        before["assignments"]["records"].append(row())
+        after = deepcopy(before)
+        assignment = after["assignments"]["records"][-1]
+        field = "submission_due_at"
+        review = assignment["field_reviews"]["dates"]
+        amendments = []
+        for revision, day in ((6, 6), (7, 7)):
+            review["last_checked_at"] = f"2026-02-0{day}"
+            date = f"2027-03-0{day}T23:59:00-06:00"
+            amendments.append(dict(
+                id=f"fiction-revision-{revision}", knowledge_revision=revision,
+                date=review["last_checked_at"], status="approved_by_enrolled_repository_maintainer",
+                assignment_id=assignment["id"], field=field,
+                old_value=assignment[field], new_value=date, **review,
+            ))
+            assignment[field] = date
+        after["changes"]["changes"].extend(amendments)
+        after["manifest"].update(knowledge_revision=7, last_approved_change_id=amendments[-1]["id"])
+        self.assertTrue(validate_catalog(lambda data: data.update(after)))
+        check_transition(before, after)
+        for index, key, message in ((0, "old_value", "Incorrect prior value"),
+                                    (1, "old_value", "Broken field history"),
+                                    (1, "new_value", "Incorrect updated value"),
+                                    (1, "source_reference", "Change lacks matching evidence")):
+            bad = deepcopy(after)
+            bad["changes"]["changes"][5 + index][key] = "mismatch"
+            with self.subTest(index=index, key=key), self.assertRaisesRegex(AssertionError, message):
+                check_transition(before, bad)

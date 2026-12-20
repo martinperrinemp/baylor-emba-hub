@@ -77,14 +77,16 @@ def _check_assignment_edits(old, new, events):
         if _value(old, field) == _value(new, field):
             continue
         assert field in events, f"Missing change for {field}"
-        event = events[field]
+        event = events[field][-1]
         if group:
             review = new.get("field_reviews", {}).get(group)
             assert review and all(event[k] == review[k] for k in EVIDENCE), "Change lacks matching evidence"
         supported_reviews[group].append(event)
-    for field, event in events.items():
-        assert event["old_value"] == _value(old, field), "Incorrect prior value"
-        assert event["new_value"] == _value(new, field), "Incorrect updated value"
+    for field, amendments in events.items():
+        assert amendments[0]["old_value"] == _value(old, field), "Incorrect prior value"
+        for earlier, later in zip(amendments, amendments[1:]):
+            assert earlier["new_value"] == later["old_value"], "Broken field history"
+        assert amendments[-1]["new_value"] == _value(new, field), "Incorrect updated value"
 
     # A deadline event can support a dates review only. A stand-alone recheck
     # (e.g. a rubric re-read with no grading change) needs its own dated event.
@@ -97,7 +99,7 @@ def _check_assignment_edits(old, new, events):
         supporting = supported_reviews[group]
         path = f"field_reviews.{group}"
         if path in events:
-            supporting.append(events[path])
+            supporting.append(events[path][-1])
         assert review and any(all(event[k] == review[k] for k in EVIDENCE)
                               for event in supporting), f"Missing independent {group} review"
 
@@ -107,10 +109,10 @@ def check_transition(before, after):
     previous = before["changes"]["changes"]
     changes = after["changes"]["changes"]
     assert changes[:len(previous)] == previous, "Published history is append-only"
-    additions = defaultdict(dict)
+    additions = defaultdict(lambda: defaultdict(list))
     for event in changes[len(previous):]:
         if "field" in event:
-            additions[event["assignment_id"]][event["field"]] = event
+            additions[event["assignment_id"]][event["field"]].append(event)
     for name, key in (("prep", "records"), ("ai-policies", "policies"), ("assignments", "records")):
         current = {item["id"]: item for item in after[name][key]}
         for old in before[name][key]:

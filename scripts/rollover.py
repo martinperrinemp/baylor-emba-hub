@@ -1,6 +1,8 @@
 """Phase 1: validate trimester links, source evidence and shareable assignment guidance."""
 from datetime import date, datetime
+import json
 from math import isclose, isfinite
+from pathlib import Path
 import re
 from zoneinfo import ZoneInfo
 
@@ -9,6 +11,11 @@ from public_safety import check_public
 CHICAGO = ZoneInfo("America/Chicago")
 TERMS = ("2026-fall", "2027-spring", "2027-summer", "2027-fall", "2028-spring")
 DATE_FIELDS = ("submission_due_at", "presentation_at", "official_due_at")
+# Frozen public revision 5 deadline values from PR #19 (4e0bfdf). A new
+# record or an edited date cannot claim this exemption via last_verified_at.
+LEGACY_FALL_DEADLINES = json.loads(
+    Path(__file__).with_name("legacy-fall-deadlines.json").read_text(encoding="utf-8")
+)
 # The archived tracker supplied these calendar dates without a time of day.
 LEGACY_DATES = {
     "qba-5330-weeks-2-5-probability-through-hypothesis-testing-readiness-qu": "2026-10-15",
@@ -181,6 +188,7 @@ def check_assignment(a, ids):
         for vals in scope.values():
             assert isinstance(vals, list) and all(isinstance(x, str) and x.strip() for x in vals)
     present = set()
+    legacy_deadlines = LEGACY_FALL_DEADLINES.get(a["id"], {}) if a["term_id"] == TERMS[0] else {}
     for key in DATE_FIELDS:
         value = a.get(key)
         if value is None:
@@ -190,7 +198,7 @@ def check_assignment(a, ids):
                 and LEGACY_DATES.get(a["id"]) == value):
             continue
         check_datetime(value)
-        if a["term_id"] != TERMS[0] or not a.get("last_verified_at"):
+        if legacy_deadlines.get(key) != value:
             present.add("dates")
     if a.get("record_status") == "cancelled":
         assert a.get("submission_due_at") is None and a.get("official_due_at") is None

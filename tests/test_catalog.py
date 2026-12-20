@@ -93,3 +93,20 @@ class CatalogTests(unittest.TestCase):
             item["guidance"]["grading"].update(change)
             with self.subTest(change=change), self.assertRaises(AssertionError):
                 add_assignment(item)
+
+    def test_new_fall_assignment_cannot_claim_legacy_dates(self):
+        item = dict(row(), term_id="2026-fall", course_offering_id="fiction-101-2026-fall",
+                    submission_due_at="2026-10-01T23:59:00-05:00", last_verified_at="2026-12-01")
+        review = item["field_reviews"].pop("dates")
+        with self.assertRaisesRegex(AssertionError, "Each supplied field needs its own source review"):
+            add_assignment(item)
+        item["field_reviews"]["dates"] = review
+        self.assertTrue(add_assignment(item))
+
+    def test_existing_fall_dates_only_qualify_when_unchanged(self):
+        # Use a historical row whose prior date is not already tied to a change event.
+        def edit(data):
+            item = data["assignments"]["records"][0]
+            item["submission_due_at"] = "2026-10-01T23:59:00-05:00"
+        with self.assertRaisesRegex(AssertionError, "Each supplied field needs its own source review"):
+            validate_catalog(edit)
