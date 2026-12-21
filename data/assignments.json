@@ -957,6 +957,3053 @@
         "qba-5330-week-10-regression-diagnostics-readiness",
         "qba-5330-week-11-logistic-regression-readiness"
       ]
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-tutorial-module-1",
+      "title": "Pre-Semester Tutorial Homework — Module 1",
+      "module": "Module 1",
+      "assignment_type": "Online homework",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-01-08T13:00:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "instructions_summary": "Complete Module 1 online exercises in myBusinessCourse. The four tutorial assignments together account for 5 percent of the course. Instructor estimates 2.5 to 3 hours for module prep including reading, optional videos, and homework.",
+        "deliverables": [
+          "Individually submit the online exercise set"
+        ],
+        "grading": {
+          "total_points": 35,
+          "course_weight_percent": null,
+          "course_weight_basis": "not_provided",
+          "weight_formula": null,
+          "criteria": []
+        },
+        "restrictions": [
+          "AI assistance with assignments requires explicit instructor authorization.",
+          "Late assignments are not accepted; missed deadlines result in zero.",
+          "Minimum 90 percent on each of the four tutorial assignments for tutorial credit; unlimited attempts.",
+          "Groups of two to three may work together, but each participant must complete and submit their own assignments."
+        ]
+      },
+      "field_reviews": {
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "course_preparation_overview",
+          "source_reference": "ACC 5305 Class 1 preparation overview; owner checked supplied materials on December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "course_preparation_overview",
+          "source_reference": "ACC 5305 Class 1 preparation overview; owner checked supplied materials on December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_course_overview",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit. ACC 5305 Class 1 preparation overview; owner checked supplied materials on December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "acc-5305-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-tutorial-module-2",
+      "title": "Pre-Semester Tutorial Homework — Module 2",
+      "module": "Module 2",
+      "assignment_type": "Online homework",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-01-08T13:00:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "instructions_summary": "Complete Module 2 online exercises in myBusinessCourse. The four tutorial assignments together account for 5 percent of the course. Instructor estimates 3 hours for module prep including reading, optional videos, and homework.",
+        "deliverables": [
+          "Individually submit the online exercise set"
+        ],
+        "grading": {
+          "total_points": 45,
+          "course_weight_percent": null,
+          "course_weight_basis": "not_provided",
+          "weight_formula": null,
+          "criteria": []
+        },
+        "restrictions": [
+          "AI assistance with assignments requires explicit instructor authorization.",
+          "Late assignments are not accepted; missed deadlines result in zero.",
+          "Minimum 90 percent on each of the four tutorial assignments for tutorial credit; unlimited attempts.",
+          "Groups of two to three may work together, but each participant must complete and submit their own assignments."
+        ]
+      },
+      "field_reviews": {
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "course_preparation_overview",
+          "source_reference": "ACC 5305 Class 1 preparation overview; owner checked supplied materials on December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "course_preparation_overview",
+          "source_reference": "ACC 5305 Class 1 preparation overview; owner checked supplied materials on December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_course_overview",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit. ACC 5305 Class 1 preparation overview; owner checked supplied materials on December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "acc-5305-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-tutorial-module-3",
+      "title": "Pre-Semester Tutorial Homework — Module 3",
+      "module": "Module 3",
+      "assignment_type": "Online homework",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-01-08T13:00:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "instructions_summary": "Complete Module 3 online exercises in myBusinessCourse. The four tutorial assignments together account for 5 percent of the course. Instructor estimates 1.5 to 2 hours for module prep including reading, optional videos, and homework.",
+        "deliverables": [
+          "Individually submit the online exercise set"
+        ],
+        "grading": {
+          "total_points": 15,
+          "course_weight_percent": null,
+          "course_weight_basis": "not_provided",
+          "weight_formula": null,
+          "criteria": []
+        },
+        "restrictions": [
+          "AI assistance with assignments requires explicit instructor authorization.",
+          "Late assignments are not accepted; missed deadlines result in zero.",
+          "Minimum 90 percent on each of the four tutorial assignments for tutorial credit; unlimited attempts.",
+          "Groups of two to three may work together, but each participant must complete and submit their own assignments."
+        ]
+      },
+      "field_reviews": {
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "course_preparation_overview",
+          "source_reference": "ACC 5305 Class 1 preparation overview; owner checked supplied materials on December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "course_preparation_overview",
+          "source_reference": "ACC 5305 Class 1 preparation overview; owner checked supplied materials on December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_course_overview",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit. ACC 5305 Class 1 preparation overview; owner checked supplied materials on December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "acc-5305-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-tutorial-comprehensive-mc",
+      "title": "Pre-Semester Tutorial — Comprehensive Multiple Choice Set",
+      "module": "Pre-semester tutorial",
+      "assignment_type": "Quiz",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-01-08T13:00:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "instructions_summary": "Complete the 10-question comprehensive tutorial set in myBusinessCourse. The four tutorial assignments together account for 5 percent of the course.",
+        "deliverables": [
+          "Individually submit the online multiple-choice set"
+        ],
+        "grading": {
+          "total_points": 20,
+          "course_weight_percent": null,
+          "course_weight_basis": "not_provided",
+          "weight_formula": null,
+          "criteria": []
+        },
+        "restrictions": [
+          "AI assistance with assignments requires explicit instructor authorization.",
+          "Late assignments are not accepted; missed deadlines result in zero.",
+          "Minimum 90 percent on each of the four tutorial assignments for tutorial credit; unlimited attempts.",
+          "Groups of two to three may work together, but each participant must complete and submit their own assignments."
+        ]
+      },
+      "field_reviews": {
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "course_preparation_overview",
+          "source_reference": "ACC 5305 Class 1 preparation overview; owner checked supplied materials on December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "course_preparation_overview",
+          "source_reference": "ACC 5305 Class 1 preparation overview; owner checked supplied materials on December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_course_overview",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit. ACC 5305 Class 1 preparation overview; owner checked supplied materials on December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "acc-5305-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-class-01-homework-module-3",
+      "title": "Class 01 Homework Exercises (Module 3)",
+      "module": "Module 3",
+      "assignment_type": "Online homework",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-01-22T13:00:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "instructions_summary": "Complete the assigned Module 3 exercises in myBusinessCourse. Online homework and class prep account for 15 percent of the course; individual weight not provided.",
+        "deliverables": [
+          "Submit the assigned online exercises"
+        ],
+        "grading": {
+          "total_points": 30,
+          "course_weight_percent": null,
+          "course_weight_basis": "not_provided",
+          "weight_formula": null,
+          "criteria": []
+        },
+        "restrictions": [
+          "AI assistance with assignments requires explicit instructor authorization.",
+          "Late assignments are not accepted; missed deadlines result in zero."
+        ]
+      },
+      "field_reviews": {
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit. ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ACC 5305 Canvas assignment list and gradebook metadata supplied by owner, checked December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "acc-5305-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-midterm-take-home",
+      "title": "Midterm exam — take-home component",
+      "module": "Midterm",
+      "assignment_type": "Exam",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "syllabus",
+      "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": null,
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "instructions_summary": "Associated with February 6 class session; submission deadline not yet confirmed. Individual problems and short answers; textbook and class notes allowed.",
+        "grading": {
+          "total_points": null,
+          "course_weight_percent": 17.5,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "25 * 0.70",
+          "criteria": [],
+          "weight_assumptions": "Syllabus describes an approximate 70/30 split of each exam, each worth 25 percent of the course."
+        },
+        "restrictions": [
+          "Complete independently; do not use AI, including to check answers.",
+          "Do not upload or share exam materials.",
+          "No make-up exams; missed components receive zero.",
+          "No consultation with others or unauthorized online resources."
+        ]
+      },
+      "field_reviews": {
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "acc-5305-2027-spring-course-ai-policy"
+      ],
+      "note": "Associated with February 6 class session; submission deadline not yet confirmed."
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-midterm-in-class",
+      "title": "Midterm exam — in-class component",
+      "module": "Midterm",
+      "assignment_type": "Exam",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "syllabus",
+      "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": null,
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "instructions_summary": "Tentatively scheduled during February 19 class; exact exam time not confirmed. Individual 30-minute multiple-choice exam.",
+        "grading": {
+          "total_points": null,
+          "course_weight_percent": 7.5,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "25 * 0.30",
+          "criteria": [],
+          "weight_assumptions": "Syllabus describes an approximate 70/30 split of each exam, each worth 25 percent of the course."
+        },
+        "restrictions": [
+          "Complete independently; do not use AI, including to check answers.",
+          "Do not upload or share exam materials.",
+          "No make-up exams; missed components receive zero.",
+          "Only a basic calculator permitted; no textbook, notes or other electronic devices."
+        ]
+      },
+      "field_reviews": {
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "acc-5305-2027-spring-course-ai-policy"
+      ],
+      "note": "Tentatively scheduled during February 19 class; exact exam time not confirmed."
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-final-in-class",
+      "title": "Comprehensive final exam — in-class component",
+      "module": "Final",
+      "assignment_type": "Exam",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "syllabus",
+      "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": null,
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "instructions_summary": "Tentatively scheduled during April 9 class; exact exam time not confirmed. Individual 30-minute multiple-choice exam.",
+        "grading": {
+          "total_points": null,
+          "course_weight_percent": 7.5,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "25 * 0.30",
+          "criteria": [],
+          "weight_assumptions": "Syllabus describes an approximate 70/30 split of each exam, each worth 25 percent of the course."
+        },
+        "restrictions": [
+          "Complete independently; do not use AI, including to check answers.",
+          "Do not upload or share exam materials.",
+          "No make-up exams; missed components receive zero.",
+          "Only a basic calculator permitted; no textbook, notes or other electronic devices."
+        ]
+      },
+      "field_reviews": {
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "acc-5305-2027-spring-course-ai-policy"
+      ],
+      "note": "Tentatively scheduled during April 9 class; exact exam time not confirmed."
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-final-take-home",
+      "title": "Comprehensive final exam — take-home component",
+      "module": "Final",
+      "assignment_type": "Exam",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "syllabus",
+      "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": null,
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "instructions_summary": "Submission deadline not yet confirmed. Individual problems and short answers; textbook and class notes allowed.",
+        "grading": {
+          "total_points": null,
+          "course_weight_percent": 17.5,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "25 * 0.70",
+          "criteria": [],
+          "weight_assumptions": "Syllabus describes an approximate 70/30 split of each exam, each worth 25 percent of the course."
+        },
+        "restrictions": [
+          "Complete independently; do not use AI, including to check answers.",
+          "Do not upload or share exam materials.",
+          "No make-up exams; missed components receive zero.",
+          "No consultation with others or unauthorized online resources."
+        ]
+      },
+      "field_reviews": {
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "acc-5305-2027-spring-course-ai-policy"
+      ],
+      "note": "Submission deadline not yet confirmed."
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-capstone",
+      "title": "Financial Statement Analysis Capstone Project",
+      "module": "Capstone",
+      "assignment_type": "Group project",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "syllabus",
+      "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": null,
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "instructions_summary": "A small group analyzes financial statements in a business setting. Groups of two to three; part of the last class session is reserved for project work. Details and final deadline not yet supplied.",
+        "grading": {
+          "total_points": null,
+          "course_weight_percent": 20,
+          "course_weight_basis": "explicit",
+          "weight_formula": null,
+          "criteria": []
+        },
+        "restrictions": [
+          "AI assistance with assignments requires explicit instructor authorization.",
+          "Late assignments are not accepted; missed deadlines result in zero."
+        ]
+      },
+      "field_reviews": {
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus",
+          "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "acc-5305-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-first-assignment",
+      "title": "First Assignment",
+      "assignment_type": "Essay",
+      "module": null,
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-02-06T13:30:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 100,
+          "course_weight_percent": 10,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "10 * 1",
+          "weight_assumptions": "Canvas currently lists one item in this weighted group; projected course contribution assumes no additional items or changes to group weights. Syllabus conflicts; use the Canvas snapshot provisionally.",
+          "criteria": []
+        },
+        "instructions_summary": "Choose a policy affecting a marketplace and analyze it in a short essay. Include graphs labeling relevant variables.",
+        "deliverables": [
+          "Short analytical essay",
+          "Properly labeled economic graphs"
+        ]
+      },
+      "field_reviews": {
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "ECO 5340 Canvas assignment guidelines supplied by enrolled maintainer, December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "ECO 5340 Canvas assignment guidelines supplied by enrolled maintainer, December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "note": "Canvas gradebook is the owner's preferred planning source pending instructor reconciliation of inconsistent syllabus grading and dates."
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-quiz-1",
+      "title": "Quiz 1",
+      "assignment_type": "Quiz",
+      "module": null,
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-02-06T13:30:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 100,
+          "course_weight_percent": 30,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "30 * 1",
+          "weight_assumptions": "Canvas currently lists one item in this weighted group; projected course contribution assumes no additional items or changes to group weights. Syllabus conflicts; use the Canvas snapshot provisionally.",
+          "criteria": []
+        }
+      },
+      "field_reviews": {
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "note": "Canvas gradebook is the owner's preferred planning source pending instructor reconciliation of inconsistent syllabus grading and dates."
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-major-project",
+      "title": "Module 5: Major Project",
+      "assignment_type": "Project",
+      "module": "Module 5",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-03-06T13:30:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": null,
+          "course_weight_percent": 30,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "30 * 1",
+          "weight_assumptions": "Canvas currently lists one item in this weighted group; projected course contribution assumes no additional items or changes to group weights. Syllabus conflicts; use the Canvas snapshot provisionally.",
+          "criteria": []
+        },
+        "instructions_summary": "Develop a case study of a business or market situation using supply and demand analysis, consumer choice analysis, or both. Correct use of economic tools and presentation quality matter.",
+        "deliverables": [
+          "Case study"
+        ]
+      },
+      "field_reviews": {
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "ECO 5340 Canvas assignment guidelines supplied by enrolled maintainer, December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "ECO 5340 Canvas assignment guidelines supplied by enrolled maintainer, December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "note": "Canvas gradebook is the owner's preferred planning source pending instructor reconciliation of inconsistent syllabus grading and dates."
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-quiz-2",
+      "title": "Quiz 2",
+      "assignment_type": "Quiz",
+      "module": null,
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-04-10T09:00:00-05:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 100,
+          "course_weight_percent": 30,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "30 * 1",
+          "weight_assumptions": "Canvas currently lists one item in this weighted group; projected course contribution assumes no additional items or changes to group weights. Syllabus conflicts; use the Canvas snapshot provisionally.",
+          "criteria": []
+        }
+      },
+      "field_reviews": {
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "note": "Canvas gradebook is the owner's preferred planning source pending instructor reconciliation of inconsistent syllabus grading and dates."
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-introduce-yourself",
+      "title": "Introduce Yourself",
+      "module": "Pre-course",
+      "assignment_type": "Discussion",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2026-12-28T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 20,
+          "course_weight_percent": 2,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "20 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Write one or two paragraphs responding to one introductory negotiation prompt; reply to at least three peers with a comment or question.",
+        "deliverables": [
+          "Initial discussion post",
+          "At least three peer replies"
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Introduce Yourself assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Introduce Yourself assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-conflict-style-assessment",
+      "title": "Conflict Style Assessment",
+      "module": "Pre-course",
+      "assignment_type": "Quiz",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-01-06T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 20,
+          "course_weight_percent": 2,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "20 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Print the worksheet, rate the 20 statements, calculate conflict-style results using assessment pages 3–5, then transfer results to Canvas. Ten questions; no time limit.",
+        "deliverables": [
+          "Complete the Canvas assessment"
+        ],
+        "restrictions": [
+          "Do not infer permission to use AI for quiz answers."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Conflict Style Assessment assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Conflict Style Assessment assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Conflict Style Assessment assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-simulation-sv",
+      "title": "Graded Simulation - SV",
+      "module": "Module 1",
+      "assignment_type": "Simulation",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": null,
+      "official_due_at": "2027-01-09T23:59:00-06:00",
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 15,
+          "course_weight_percent": 1.5,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "15 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Conducted during class; instructor records the result and any materials.",
+        "restrictions": [
+          "Protect confidential role information."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Graded Simulation - SV assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Graded Simulation - SV assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ],
+      "note": "Canvas gradebook deadline is not a student upload or confirmed exact event time."
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-module-1-discussion",
+      "title": "Module 1: Discussion",
+      "module": "Module 1",
+      "assignment_type": "Discussion",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-01-10T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 20,
+          "course_weight_percent": 2,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "20 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Reflect on the Carter Racing simulation, bias, team decision processes, communication, dissent and effective coordination.",
+        "deliverables": [
+          "Initial short paragraph",
+          "At least three peer replies"
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 1: Discussion assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 1: Discussion assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-module-1-outside-negotiation",
+      "title": "Module 1: Outside Negotiation Analysis",
+      "module": "Module 1",
+      "assignment_type": "Analysis",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-01-10T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 15,
+          "course_weight_percent": 1.5,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "15 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Evaluate a prior professional or other non-class negotiation as a success or failure, applying the module concepts using the supplied Negotiation Information Form.",
+        "deliverables": [
+          "Completed and titled form with identifying name for Canvas submission",
+          "PDF submission"
+        ],
+        "restrictions": [
+          "Do not use classroom or previously graded negotiations."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 1: Outside Negotiation Analysis assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 1: Outside Negotiation Analysis assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 1: Outside Negotiation Analysis assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ],
+      "note": "Rubric not yet supplied; PDF is the common accepted format across inconsistent Word/PDF instructions."
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-simulation-mc",
+      "title": "Graded Simulation - MC",
+      "module": "Weekend 1a",
+      "assignment_type": "Simulation",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-02-03T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 20,
+          "course_weight_percent": 2,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "20 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Conduct the negotiation outside class and submit the agreement or no-agreement form in Canvas. Confidential role and form expected by email 14 days before deadline (approximately January 20).",
+        "deliverables": [
+          "Agreement or no-agreement form, PDF or Word"
+        ],
+        "restrictions": [
+          "Keep confidential role information out of shared or AI systems."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Graded Simulation - MC assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Graded Simulation - MC assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Graded Simulation - MC assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-module-1-knowledge-check",
+      "title": "Module 1: Knowledge Check",
+      "module": "Module 1",
+      "assignment_type": "Quiz",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-02-04T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 10,
+          "course_weight_percent": 1,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "10 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Five questions, no time limit; general negotiation, difficult conversations, conflict styles and first-weekend material.",
+        "deliverables": [
+          "Complete the Canvas quiz"
+        ],
+        "restrictions": [
+          "Do not infer permission to use AI on assessments."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 1: Knowledge Check assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 1: Knowledge Check assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 1: Knowledge Check assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-module-2-outside-negotiation",
+      "title": "Module 2: Outside Negotiation Analysis",
+      "module": "Module 2",
+      "assignment_type": "Analysis",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-02-07T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 15,
+          "course_weight_percent": 1.5,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "15 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Evaluate a prior professional or other non-class negotiation as a success or failure, applying the module concepts using the supplied Negotiation Information Form.",
+        "deliverables": [
+          "Completed and titled form with identifying name for Canvas submission",
+          "PDF submission"
+        ],
+        "restrictions": [
+          "Do not use classroom or previously graded negotiations."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 2: Outside Negotiation Analysis assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 2: Outside Negotiation Analysis assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 2: Outside Negotiation Analysis assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ],
+      "note": "PDF is the common accepted format across inconsistent Word/PDF instructions."
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-module-2-discussion",
+      "title": "Module 2: Discussion",
+      "module": "Module 2",
+      "assignment_type": "Discussion",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-02-14T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 20,
+          "course_weight_percent": 2,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "20 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Discuss leadership of negotiating teams, delegation, hierarchy, inclusiveness, cultural communication and preparation for complex or multi-party negotiations.",
+        "deliverables": [
+          "Initial discussion response; additional reply requirements not supplied"
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 2: Discussion assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 2: Discussion assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-module-2-knowledge-check",
+      "title": "Module 2: Knowledge Check",
+      "module": "Module 2",
+      "assignment_type": "Quiz",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-02-18T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 10,
+          "course_weight_percent": 1,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "10 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Five questions, no time limit; first two class weekends.",
+        "deliverables": [
+          "Complete the Canvas quiz"
+        ],
+        "restrictions": [
+          "Do not infer permission to use AI on assessments."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 2: Knowledge Check assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 2: Knowledge Check assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 2: Knowledge Check assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-simulation-jm",
+      "title": "Graded Simulation - JM",
+      "module": "Weekend 2a",
+      "assignment_type": "Simulation",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-02-19T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 20,
+          "course_weight_percent": 2,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "20 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Conducted in class; preparation worksheet due before class, even though Canvas lists 11:59 PM.",
+        "deliverables": [
+          "Preparation worksheet before class"
+        ],
+        "restrictions": [
+          "Keep confidential role information private."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Graded Simulation - JM assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Graded Simulation - JM assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Graded Simulation - JM assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ],
+      "note": "Exact pre-class cutoff and session time not confirmed."
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-module-3-outside-negotiation",
+      "title": "Module 3: Outside Negotiation Analysis",
+      "module": "Module 3",
+      "assignment_type": "Analysis",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-02-21T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 15,
+          "course_weight_percent": 1.5,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "15 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Evaluate a prior professional or other non-class negotiation as a success or failure, applying the module concepts using the supplied Negotiation Information Form.",
+        "deliverables": [
+          "Completed and titled form with identifying name for Canvas submission",
+          "PDF submission"
+        ],
+        "restrictions": [
+          "Do not use classroom or previously graded negotiations."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 3: Outside Negotiation Analysis assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 3: Outside Negotiation Analysis assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 3: Outside Negotiation Analysis assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ],
+      "note": "PDF is the common accepted format across inconsistent Word/PDF instructions."
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-module-3-discussion",
+      "title": "Module 3: Discussion",
+      "module": "Module 3",
+      "assignment_type": "Discussion",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-02-28T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 20,
+          "course_weight_percent": 2,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "20 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Reflect on surprising learning, cultural habits and changes to approach in negotiation simulations.",
+        "deliverables": [
+          "Initial discussion response; additional reply requirements not supplied"
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 3: Discussion assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 3: Discussion assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-final-simulation-worksheet",
+      "title": "Final Simulation Contract Preparation Worksheet",
+      "module": "Final simulation",
+      "assignment_type": "Worksheet",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-03-04T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 30,
+          "course_weight_percent": 3,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "30 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Complete the preparation worksheet based on the assigned role; address all parties. Check the form for questions that expressly allow AI.",
+        "deliverables": [
+          "Completed worksheet for all parties"
+        ],
+        "restrictions": [
+          "Do not upload role packets or confidential information.",
+          "Do not use simulation entity names; use generic descriptions.",
+          "Do not identify the negotiation as a classroom activity when interacting with AI.",
+          "Use AI only on questions explicitly allowing it; analogous-entity research is permitted within restrictions.",
+          "After worksheet submission, AI may be used before negotiation subject to the same relevant confidentiality and research boundaries."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Final Simulation Contract Preparation Worksheet assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Final Simulation Contract Preparation Worksheet assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Final Simulation Contract Preparation Worksheet assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy",
+        "mgt-5340-2027-spring-worksheet-ai-policy"
+      ],
+      "note": "Additional information to be discussed in class."
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-simulation-wmc",
+      "title": "Graded Simulation - WMC",
+      "module": null,
+      "assignment_type": "Simulation",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-03-05T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 20,
+          "course_weight_percent": 2,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "20 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Receive confidential role before class by email; upload preparation worksheet. Negotiation conducted in class.",
+        "deliverables": [
+          "Preparation worksheet"
+        ],
+        "restrictions": [
+          "Do not discuss the simulation before instructed; protect role information."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Graded Simulation - WMC assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Graded Simulation - WMC assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Graded Simulation - WMC assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-module-3-knowledge-check",
+      "title": "Module 3: Knowledge Check",
+      "module": "Module 3",
+      "assignment_type": "Quiz",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-03-05T23:59:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 10,
+          "course_weight_percent": 1,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "10 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Two questions, no time limit; specific topics not stated.",
+        "deliverables": [
+          "Complete the Canvas quiz"
+        ],
+        "restrictions": [
+          "Do not infer permission to use AI on assessments."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 3: Knowledge Check assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 3: Knowledge Check assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Module 3: Knowledge Check assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ]
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-culminating-project",
+      "title": "Culminating Project: Assignment Submission",
+      "module": "Final simulation",
+      "assignment_type": "Simulation",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": null,
+      "official_due_at": "2027-04-09T23:00:00-05:00",
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 100,
+          "course_weight_percent": 10,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "100 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Participate in a multi-party mediated commercial dispute; performance during mediation determines points. Simulation approximately three hours. Role information distributed separately.",
+        "restrictions": [
+          "Keep assigned confidential materials private."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Culminating Project: Assignment Submission assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Culminating Project: Assignment Submission assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ],
+      "note": "Exact mediation session time and separate submission requirements not established; Canvas deadline retained as listed."
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-in-class-advocacy-attendance",
+      "title": "In-Class Advocacy & Attendance",
+      "module": null,
+      "assignment_type": "Participation",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": null,
+      "official_due_at": "2027-04-10T23:59:00-05:00",
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 100,
+          "course_weight_percent": 10,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "100 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "In-class advocacy and attendance assessment; detailed requirements not yet supplied."
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 In-Class Advocacy & Attendance assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ],
+      "note": "Canvas listed deadline, not a confirmed upload."
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-final-settlement",
+      "title": "Final Simulation - Settlement / Contract Writing",
+      "module": "Final simulation",
+      "assignment_type": "Writing",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-04-17T17:00:00-05:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 170,
+          "course_weight_percent": 17,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "170 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": []
+        },
+        "instructions_summary": "Independently write the mediation-based settlement agreement. Include parties, recitals covering each party's position and interests, terms, signatures, choice of law and venue, dispute resolution and entire-agreement provisions; at least one term per party.",
+        "deliverables": [
+          "Written settlement agreement in Canvas"
+        ],
+        "restrictions": [
+          "Use an approved typeface, 12-point body text, one-inch margins, numbered pages; headings up to 14 points. Attribute internet-sourced clauses as required."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Final Simulation - Settlement / Contract Writing assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Final Simulation - Settlement / Contract Writing assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Final Simulation - Settlement / Contract Writing assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ],
+      "note": "Spacing wording is ambiguous; confirm with instructor. Full grading allocation not supplied."
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-negotiation-analysis-paper",
+      "title": "Negotiation Analysis Paper",
+      "module": null,
+      "assignment_type": "Paper",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-04-17T23:59:00-05:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 250,
+          "course_weight_percent": 25,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "250 / 1000 * 100",
+          "weight_assumptions": "Syllabus states 1000 total course points; Canvas currently lists 900 quantified points. Percentage is relative to stated course total, not live earned results.",
+          "criteria": [
+            {
+              "label": "Writing mechanics",
+              "points": 10,
+              "percent_of_assignment": null
+            },
+            {
+              "label": "MLA or Chicago style",
+              "points": 10,
+              "percent_of_assignment": null
+            },
+            {
+              "label": "Description and thesis",
+              "points": 20,
+              "percent_of_assignment": null
+            },
+            {
+              "label": "Seven course theories or strategies",
+              "points": 70,
+              "percent_of_assignment": null
+            },
+            {
+              "label": "Critical argument",
+              "points": 25,
+              "percent_of_assignment": null
+            },
+            {
+              "label": "Evaluation and lessons learned",
+              "points": 25,
+              "percent_of_assignment": null
+            },
+            {
+              "label": "Professional application",
+              "points": 25,
+              "percent_of_assignment": null
+            },
+            {
+              "label": "Ethical application",
+              "points": 25,
+              "percent_of_assignment": null
+            },
+            {
+              "label": "Oral Q&A effectiveness",
+              "points": 10,
+              "percent_of_assignment": null
+            },
+            {
+              "label": "Oral Q&A subject knowledge",
+              "points": 10,
+              "percent_of_assignment": null
+            },
+            {
+              "label": "Oral Q&A theory knowledge",
+              "points": 20,
+              "percent_of_assignment": null
+            }
+          ]
+        },
+        "instructions_summary": "Semester-long critical analysis of a historical negotiation: background and thesis, evaluation using at least seven course concepts, professional application and ethical behavior. Individual five-minute Zoom Q&A in exam period; appointment pending.",
+        "deliverables": [
+          "Paper in Canvas",
+          "Individual five-minute Q&A"
+        ],
+        "restrictions": [
+          "Use MLA or Chicago style. Treaty of Versailles and Status Quo Agreement excluded; seek authorization for other topics as required."
+        ]
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Negotiation Analysis Paper assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Negotiation Analysis Paper assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "restrictions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Negotiation Analysis Paper assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ],
+      "note": "Begin early; Q&A appointment not yet scheduled."
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-roll-call-attendance",
+      "title": "Roll Call Attendance",
+      "module": null,
+      "assignment_type": "Attendance",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": null,
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": null,
+          "course_weight_percent": null,
+          "course_weight_basis": "not_provided",
+          "weight_formula": null,
+          "criteria": []
+        },
+        "instructions_summary": "Listed in Canvas without possible points or a deadline."
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Roll Call Attendance assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ],
+      "note": "Owner hypothesis: 100 remaining points may come from Roll Call Attendance. This is not instructor-confirmed; possible points and course weight intentionally unknown."
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-extra-credit",
+      "title": "Extra Credit",
+      "module": null,
+      "assignment_type": "Extra credit",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": null,
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": null,
+          "course_weight_percent": null,
+          "course_weight_basis": "not_provided",
+          "weight_formula": null,
+          "criteria": []
+        },
+        "instructions_summary": "Listed in Canvas without quantified available bonus points or deadline."
+      },
+      "field_reviews": {
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "syllabus_and_gradebook",
+          "source_reference": "MGT 5340 Spring 2027 syllabus; owner confirmed review against supplied materials December 20, 2026. MGT 5340 Canvas gradebook and syllabus course summary; owner confirmed supplied assignment dates and possible points December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "ai_use": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "instructor_ai_policy",
+          "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "MGT 5340 Extra Credit assignment instructions or gradebook metadata, owner-confirmed December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "ai_policy_ids": [
+        "mgt-5340-2027-spring-course-ai-policy"
+      ],
+      "note": "The zero-point gradebook placeholder does not establish maximum bonus credit."
     }
   ],
   "status": "active_records_student_attested_fall_2026",

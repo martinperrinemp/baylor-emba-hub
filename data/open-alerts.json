@@ -1,4 +1,23 @@
 {
   "schema_version": "1.0.0",
-  "alerts": []
+  "alerts": [
+    {
+      "id": "eco-5340-2027-spring-syllabus-canvas-conflict",
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "urgent": false,
+      "verification_status": "conflicted",
+      "summary": "ECO 5340 syllabus and Canvas disagree on textbooks, chapter readings, graded assignments, quiz schedule, and course weights. Owner selected syllabus textbooks, readings and January 9 ungraded diagram, and Canvas dates and weighted groups for currently listed graded work. Syllabus also mentions a March 6 firm assignment, March 5 quiz, and April 10 group presentations; do not treat these as additional confirmed assignments without instructor clarification. Check current Canvas and instructor guidance. AI permission is not established."
+    },
+    {
+      "id": "mgt-5340-2027-spring-unallocated-points",
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "urgent": false,
+      "verification_status": "needs_verification",
+      "summary": "Syllabus specifies 1000 total course points; 20 dated Canvas items total 900. Owner suspects the remaining 100 may be Roll Call Attendance, which has no points listed; not instructor-confirmed. Extra credit allocation also unknown. Do not represent the attendance estimate as an official grading requirement. Exact module-to-session dates and paper Q&A appointment remain unconfirmed."
+    }
+  ]
 }

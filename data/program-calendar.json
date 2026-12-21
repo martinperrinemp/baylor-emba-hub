@@ -624,5 +624,223 @@
     "Yellow one-day highlights in February and September 2027 are reproduced as one-day class dates with time to verify.",
     "Schedules and payment dates subject to change.",
     "Displayed QBA modules refer to the course session time block; all reading/viewing should be completed in advance where required by Canvas."
+  ],
+  "course_sessions": [
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-session-2027-01-08",
+      "date": "2027-01-08",
+      "start_time": "13:00",
+      "end_time": "16:30",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "syllabus",
+        "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit. Schedule is tentative; check Canvas for revisions.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-session-2027-02-05",
+      "date": "2027-02-05",
+      "start_time": "13:00",
+      "end_time": "16:30",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "syllabus",
+        "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit. Schedule is tentative; check Canvas for revisions.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-session-2027-02-06",
+      "date": "2027-02-06",
+      "start_time": "09:00",
+      "end_time": "12:30",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "syllabus",
+        "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit. Schedule is tentative; check Canvas for revisions.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-session-2027-02-19",
+      "date": "2027-02-19",
+      "start_time": "13:00",
+      "end_time": "16:30",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "syllabus",
+        "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit. Schedule is tentative; check Canvas for revisions.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-session-2027-03-05",
+      "date": "2027-03-05",
+      "start_time": "13:00",
+      "end_time": "16:30",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "syllabus",
+        "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit. Schedule is tentative; check Canvas for revisions.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-session-2027-04-09",
+      "date": "2027-04-09",
+      "start_time": "13:00",
+      "end_time": "16:30",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "syllabus",
+        "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit. Schedule is tentative; check Canvas for revisions.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-session-2027-01-08",
+      "date": "2027-01-08",
+      "start_time": "17:00",
+      "end_time": "20:30",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "syllabus",
+        "source_reference": "ECO 5340 Spring 2027 syllabus supplied by enrolled maintainer and selected for class dates and readings on December 20, 2026. Session topic: Supply and demand. Confirm current timetable.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-session-2027-01-09",
+      "date": "2027-01-09",
+      "start_time": "13:30",
+      "end_time": "17:00",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "syllabus",
+        "source_reference": "ECO 5340 Spring 2027 syllabus supplied by enrolled maintainer and selected for class dates and readings on December 20, 2026. Session topic: Consumer choice. Confirm current timetable.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-session-2027-02-06",
+      "date": "2027-02-06",
+      "start_time": "13:30",
+      "end_time": "17:00",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "syllabus",
+        "source_reference": "ECO 5340 Spring 2027 syllabus supplied by enrolled maintainer and selected for class dates and readings on December 20, 2026. Session topic: Trade and consumer surplus. Confirm current timetable.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-session-2027-03-05",
+      "date": "2027-03-05",
+      "start_time": "17:00",
+      "end_time": "20:30",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "syllabus",
+        "source_reference": "ECO 5340 Spring 2027 syllabus supplied by enrolled maintainer and selected for class dates and readings on December 20, 2026. Session topic: Policy applications. Confirm current timetable.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-session-2027-03-06",
+      "date": "2027-03-06",
+      "start_time": "13:30",
+      "end_time": "17:00",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "syllabus",
+        "source_reference": "ECO 5340 Spring 2027 syllabus supplied by enrolled maintainer and selected for class dates and readings on December 20, 2026. Session topic: Market structure and AI. Confirm current timetable.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-session-2027-04-10",
+      "date": "2027-04-10",
+      "start_time": "09:00",
+      "end_time": "12:30",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "syllabus",
+        "source_reference": "ECO 5340 Spring 2027 syllabus supplied by enrolled maintainer and selected for class dates and readings on December 20, 2026. Session topic: Health care in the United States. Confirm current timetable.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
+    }
   ]
 }

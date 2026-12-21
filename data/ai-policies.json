@@ -68,6 +68,128 @@
       "restricted_uses_captured": [],
       "disclosure_requirement_captured": "If AI is used, disclose its use on the opening slide.",
       "open_questions": "Recheck the exact scope of permitted assistance and presentation/slide submission instructions. This does not authorize AI use on other ENT, MGT or QBA assessments."
+    },
+    {
+      "course_id": "ACC 5305",
+      "term_id": "2027-spring",
+      "course_offering_id": "acc-5305-2027-spring",
+      "id": "acc-5305-2027-spring-course-ai-policy",
+      "policy_scope": "course",
+      "verification_status": "verified",
+      "verified_permission": false,
+      "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+      "source_type": "syllabus",
+      "last_verified_at": "2026-12-20",
+      "title": "ACC 5305 — AI prohibited for assignments unless explicitly authorized",
+      "captured_guidance": "Assignments must be the student's own work; AI tools, including editing tools, may not assist any portion unless the instructor expressly permits the use. Unauthorized AI violates the course Honor Code policy. Exam materials must not be provided to AI; AI may not generate or verify exam answers. Administrative planning only is the assistant's conservative default, not instructor-confirmed permission for AI use.",
+      "allowed_uses_captured": [],
+      "restricted_uses_captured": [
+        "all ai use",
+        "AI assistance with completing or checking assignments",
+        "Uploading or entering exam materials in AI tools"
+      ],
+      "open_questions": "Any exception requires specific instructor guidance. No permission inferred for tutoring or assignment assistance.",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "syllabus",
+        "source_reference": "ACC 5305 Spring 2027 syllabus; owner checked supplied materials on December 20, 2026. Not a live Canvas audit.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-course-ai-policy",
+      "policy_scope": "course",
+      "verification_status": "needs_verification",
+      "verified_permission": false,
+      "source_type": "syllabus",
+      "source_reference": "ECO 5340 Spring 2027 syllabus supplied by enrolled maintainer and selected for class dates and readings on December 20, 2026.",
+      "last_verified_at": null,
+      "title": "ECO 5340 — AI assignment permission not established",
+      "captured_guidance": "The supplied syllabus refers to the Honor Code but provides no specific authorization for AI-assisted coursework. Limit the assistant to administrative planning until instructor permission is clarified.",
+      "allowed_uses_captured": [],
+      "restricted_uses_captured": [],
+      "open_questions": "Ask the instructor whether and for which tasks AI assistance is permitted. Do not infer permission from silence.",
+      "field_review": {
+        "verification_status": "needs_verification",
+        "review_basis": "not_checked",
+        "source_type": "syllabus",
+        "source_reference": "ECO 5340 Spring 2027 syllabus supplied by enrolled maintainer and selected for class dates and readings on December 20, 2026.",
+        "source_issued_at": null,
+        "last_checked_at": null,
+        "effective_at": null
+      }
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-course-ai-policy",
+      "policy_scope": "course",
+      "verification_status": "verified",
+      "verified_permission": false,
+      "source_type": "instructor_ai_policy",
+      "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "title": "MGT 5340 — independent analysis first, conditional AI evaluation second",
+      "captured_guidance": "Unless an assignment explicitly states otherwise, preserve a complete independently produced analysis before AI use. Only then may approved tools test assumptions, challenge reasoning, explore alternatives and blind spots, compare frameworks and refine presentation. Student independently verifies claims and retains responsibility. Do not infer permission for assessments or use confidential materials. This is conditional guidance, not a blanket AI grant.",
+      "allowed_uses_captured": [
+        "After completing and preserving independent substantive work: critique reasoning, test assumptions, explore alternate perspectives, identify blind spots, compare frameworks and refine presentation."
+      ],
+      "restricted_uses_captured": [
+        "Complete and preserve independent substantive work before any AI engagement unless explicit assignment instructions provide otherwise.",
+        "Do not upload confidential or sensitive information to unauthorized AI systems.",
+        "Do not use AI during independent assessments or infer permission for quizzes."
+      ],
+      "disclosure_requirement_captured": "Preserve original work, record tool and key prompts, feedback and accepted or rejected recommendations with reasons, and submit final work. Preparation forms containing those questions substitute for separate engagement summary.",
+      "open_questions": "Confirm assignment-specific restrictions and approved tools before any assistance.",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "instructor_ai_policy",
+        "source_reference": "MGT 5340 instructor AI policy and syllabus; owner confirmed supplied policy December 20, 2026.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
+    },
+    {
+      "course_id": "MGT 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "mgt-5340-2027-spring",
+      "id": "mgt-5340-2027-spring-worksheet-ai-policy",
+      "assignment_id": "mgt-5340-2027-spring-final-simulation-worksheet",
+      "policy_scope": "assignment",
+      "verification_status": "verified",
+      "verified_permission": false,
+      "source_type": "student_supplied_canvas_assignment_guidelines",
+      "source_reference": "MGT 5340 Final Simulation Contract Preparation Worksheet instructions; owner confirmed December 20, 2026.",
+      "last_verified_at": "2026-12-20",
+      "title": "Final simulation worksheet — limited question-specific AI use",
+      "captured_guidance": "Consult worksheet to determine which answers expressly permit AI. Research analogous entities using generic descriptions. After submitting the worksheet, AI is permitted before the negotiation subject to the stated confidentiality and research constraints.",
+      "allowed_uses_captured": [
+        "Research analogous entities using generic descriptions; only worksheet answers expressly allowed by the form."
+      ],
+      "restricted_uses_captured": [
+        "Do not upload role packets or confidential information.",
+        "Do not use simulation entity names; use generic descriptions.",
+        "Do not identify the negotiation as a classroom activity when interacting with AI."
+      ],
+      "open_questions": "Worksheet-specific authorized questions have not been supplied; do not infer permission for other questions.",
+      "field_review": {
+        "verification_status": "verified",
+        "review_basis": "owner_verified_against_supplied_materials",
+        "source_type": "student_supplied_canvas_assignment_guidelines",
+        "source_reference": "MGT 5340 Final Simulation Contract Preparation Worksheet instructions; owner confirmed December 20, 2026.",
+        "source_issued_at": null,
+        "last_checked_at": "2026-12-20",
+        "effective_at": null
+      }
     }
   ],
   "guidance": "Unverified student-prepared summaries are ONLY leads to be confirmed. They are not permission to use AI. A useful AI tool is not automatically permitted for assessed coursework. Assignment-specific current instructor/Canvas rules supersede this catalog. Unlisted assignments, including all MGT and QBA work in this snapshot, have UNKNOWN AI-use permissions; never infer approval."
