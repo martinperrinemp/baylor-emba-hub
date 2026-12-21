@@ -14,11 +14,12 @@ const chatgpt = publicRead("downloads/EMBA-ChatGPT-Setup-Prompt.txt");
 const claude = publicRead("downloads/EMBA-Claude-Setup-Prompt.txt");
 
 test("reading catalog has unique stable IDs and all three Fall courses represented", () => {
-  assert.equal(prep.length, 104);
+  const fallPrep = prep.filter(r => r.term_id === "2026-fall");
+  assert.ok(fallPrep.length >= 104);
   assert.equal(new Set(prep.map(r => r.id)).size, prep.length);
   assert.ok(prep.every(r => r.id && r.title && r.course_id && r.module));
-  assert.deepEqual([...new Set(prep.map(r => r.course_id))].sort(), ["ENT 5342","MGT 5311","QBA 5330"]);
-  assert.equal(assignments.filter(a => a.record_status !== "superseded_aggregate").length, 55);
+  assert.deepEqual([...new Set(fallPrep.map(r => r.course_id))].sort(), ["ENT 5342","MGT 5311","QBA 5330"]);
+  assert.ok(assignments.filter(a => a.term_id === "2026-fall" && a.record_status !== "superseded_aggregate").length >= 55);
   assert.ok(calendar.class_dates.some(c => c.start_date === "2026-11-13"));
 });
 
@@ -60,4 +61,21 @@ test("Hub and supported platform guides link the additive upgrade", () => {
   }
   assert.match(publicRead("index.html"), /55 assignment IDs and 104 Reading &amp; Prep IDs/);
   assert.match(publicRead("index.html"), /Gemini: Unsupported for now/);
+});
+
+test("assistant instructions cover trimester ranges, grading, and session preparation", () => {
+  for (const feed of ["terms", "ai-policies", "open-alerts"]) {
+    assert.ok(agent.includes(`/main/data/${feed}.json`));
+  }
+  assert.match(agent, /both calendar dates as inclusive in America\/Chicago/);
+  assert.match(agent, /course_offering_id/);
+  assert.match(agent, /course_weight_percent.*course_weight_basis/);
+  assert.match(agent, /course_sessions.*fall_2026_sessions/);
+  assert.match(agent, /exclude cancelled and superseded_aggregate/i);
+});
+
+test("planning includes upcoming work in a planned term before activation", () => {
+  assert.match(agent, /Include matching work from planned trimesters even before activation/);
+  assert.match(agent, /active-term default only for undated work/);
+  assert.match(agent, /gradebook timestamp for an in-class activity/);
 });

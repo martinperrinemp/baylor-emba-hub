@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "program": "Baylor MBA in Dallas — Class of 2028",
+  "period_type": "trimester",
+  "active_term_id": "2026-fall",
+  "notes": "Fall 2026 remains the active catalog term until the owner approves and publishes a Spring 2027 import. Term boundaries are unverified and intentionally null. Spring 2028 is the intended graduation trimester, not an independently verified graduation date.",
+  "terms": [
+    {
+      "id": "2026-fall",
+      "label": "Fall 2026",
+      "status": "active",
+      "start_date": null,
+      "end_date": null,
+      "graduation_term": false
+    },
+    {
+      "id": "2027-spring",
+      "label": "Spring 2027",
+      "status": "planned",
+      "start_date": null,
+      "end_date": null,
+      "graduation_term": false
+    },
+    {
+      "id": "2027-summer",
+      "label": "Summer 2027",
+      "status": "planned",
+      "start_date": null,
+      "end_date": null,
+      "graduation_term": false
+    },
+    {
+      "id": "2027-fall",
+      "label": "Fall 2027",
+      "status": "planned",
+      "start_date": null,
+      "end_date": null,
+      "graduation_term": false
+    },
+    {
+      "id": "2028-spring",
+      "label": "Spring 2028",
+      "status": "planned",
+      "start_date": null,
+      "end_date": null,
+      "graduation_term": true
+    }
+  ]
+}

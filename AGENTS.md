@@ -4,7 +4,7 @@ Applies to any AI assistant using this repository. This is a **public, unofficia
 
 ## Codex development handoff (October 17, 2026)
 
-**Current product direction (December 19, 2026):** The owner closed the pilot for roadmap sequencing after independent successful testing. **Spring 2027 semester rollover is the active priority.** Owner-assisted deadline corrections can continue manually; self-service approvals/Discord alerts, Tips & Resources, Student Deals, and homepage reorganization are deferred until more interest is demonstrated. The rollover must preserve Fall history and private progress, introduce stable term identity, and plan source-dated **public-safe** assignment instructions, grading/rubric summaries, and scope/exclusions. These expanded fields are **not implemented yet**. Historic details live in [roadmap archive](docs/ROADMAP-HISTORY-2026-10-17.md). Use [Codex setup](docs/CODEX-SETUP.md) for environment onboarding.
+**Current product direction:** Spring rollover is the active priority. Canvas governs official academic requirements. GitHub is the shared academic metadata source, and students primarily use their own ChatGPT or Claude assistant for planning. The website provides onboarding, instruction updates, cohort resources, tools, and class and travel logistics. Its simple upcoming list reads the same catalog. Personal progress and calendars stay in student-owned services. Preserve Fall history, stable IDs, and field-specific public-safe provenance. See the [roadmap](docs/ROADMAP.md) and [manual import](docs/SEMESTER-IMPORT.md).
 
 **When coding this repo:**
 - Prefer the **smallest scoped PR** for an explicitly selected roadmap slice. Read only docs relevant to that slice, inspect the existing implementation and tests, run checks, and report actual results or blockers.
@@ -18,7 +18,7 @@ Applies to any AI assistant using this repository. This is a **public, unofficia
 
 ## Spring 2027 rollover implementation brief (December 19, 2026)
 
-Read [owner-approved rollover design decisions](docs/ROLLOVER-IMPLEMENTATION-DECISIONS.md) before implementing term-aware catalogs, assignment guidance, AI-policy fallback, private-note separation, or semester publication. Stage only public-safe previews in a reviewed GitHub PR; **never treat a draft PR as approved source data or claim a source was independently checked in Canvas**. The owner explicitly approves coursework publication; this documentation decision is not approval of future Spring records. Assignment help is optional and must not proactively offer to author assessed papers. Keep public Hub a read-only dashboard, with Active / Previous course grouping.
+Read [owner-approved rollover design decisions](docs/ROLLOVER-IMPLEMENTATION-DECISIONS.md) before implementing term-aware catalogs, assignment guidance, AI-policy fallback, private-note separation, or semester publication. Stage only public-safe previews in a reviewed GitHub PR; **never treat a draft PR as approved source data or claim a source was independently checked in Canvas**. The owner explicitly approves coursework publication; this documentation decision is not approval of future Spring records. Assignment help is optional and must not proactively offer to author assessed papers. Use the trimester registry for active and historical coursework selection in the assistant workflow.
 
 ## Latest progress integration decision (October 16, 2026 CDT)
 

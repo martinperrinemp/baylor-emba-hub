@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
 import {publicDataResponse,PUBLIC_DATA_FILES} from "../src/public.mjs";
 
 test("Only explicitly public JSON filenames can be retrieved",async()=>{
@@ -9,6 +10,7 @@ test("Only explicitly public JSON filenames can be retrieved",async()=>{
  assert.equal(fetched,false);
  assert.deepEqual(PUBLIC_DATA_FILES.includes("assignments.json"),true);
  assert.equal(PUBLIC_DATA_FILES.includes("prep.json"),true);
+ assert.equal(PUBLIC_DATA_FILES.includes("terms.json"),true);
 });
 
 test("Serves allowed GitHub JSON with short-lived public caching",async()=>{
@@ -45,4 +47,48 @@ test("Read-only prep file is explicitly allowed and fetches only public GitHub d
  assert.equal(response.status,200);
  assert.equal((await response.json()).records[0].id,"example");
  assert.equal(requestUrl,"https://raw.githubusercontent.com/martinperrinemp/baylor-emba-hub/main/data/prep.json");
+});
+
+const registry=JSON.parse(readFileSync(new URL("../../data/terms.json",import.meta.url),"utf8"));
+
+test("Serves the public trimester registry from main without inferring the active term",async()=>{
+ let requested;
+ const r=await publicDataResponse("terms.json",async url=>{
+  requested=url;
+  return Response.json(registry);
+ });
+ assert.equal(requested,"https://raw.githubusercontent.com/martinperrinemp/baylor-emba-hub/main/data/terms.json");
+ assert.equal(r.status,200);
+ assert.deepEqual(await r.json(),registry);
+});
+
+test("Missing, malformed or inconsistent term snapshots fail without caching",async()=>{
+ const [first,...rest]=registry.terms;
+ const invalid=[
+  new Response("missing",{status:404}),new Response("{"),Response.json({}),
+  Response.json({...registry,terms:[]}),
+  Response.json({...registry,terms:[first,first,...rest]}),
+  Response.json({...registry,terms:[{...first,status:"unknown"},...rest]}),
+  Response.json({...registry,terms:[{...first,start_date:"2026-02-30"},...rest]}),
+  Response.json({...registry,active_term_id:"2099-fall"}),
+  Response.json({...registry,terms:[{...first,student_name:"Fictional"},...rest]})
+ ];
+ for(const snapshot of invalid){
+  const r=await publicDataResponse("terms.json",async()=>snapshot);
+  assert.equal(r.status,502);
+  assert.equal(r.headers.get("cache-control"),"no-store");
+  assert.equal((await r.json()).ok,false);
+ }
+});
+
+test("The snapshot limit counts streamed UTF-8 bytes even without a reliable content length",async()=>{
+ const body=JSON.stringify({...registry,notes:"é".repeat(100)});
+ const atLimit=body+" ".repeat(256000-Buffer.byteLength(body));
+ const valid=await publicDataResponse("terms.json",async()=>new Response(atLimit));
+ assert.equal(valid.status,200);
+ for(const headers of [{},{"content-length":"100"}]){
+  const oversized=await publicDataResponse("terms.json",async()=>new Response(atLimit+" ",{headers}));
+  assert.equal(oversized.status,502);
+  assert.equal(oversized.headers.get("cache-control"),"no-store");
+ }
 });

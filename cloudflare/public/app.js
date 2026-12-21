@@ -138,7 +138,7 @@ function renderPrep(data){
    }
    const details=elt("details","prep-source");
    details.append(elt("summary","","Source / verification"),
-    elt("p","",item.source_reference||"Student-prepared Fall 2026 reading tracker. Verify with current course instructions."));
+    elt("p","",item.source_reference||"Verify preparation with current course instructions."));
    body.append(details);
    const date=elt("div","prep-date");
    date.append(elt("strong","","Prep/discuss date"),elt("div","",safeDate(item.due_or_discuss_date)||"Not provided"));
@@ -152,12 +152,12 @@ function renderPrep(data){
  moduleFilter.addEventListener("change",draw);
  draw();
  text($("prep-count"),String(items.length-reviewed));
- text($("prep-status"),items.length+" reading and preparation items are listed, including QBA module lists. "+(items.length-reviewed)+" require cohort review. Module-only lists have no assigned due date; check Canvas.");
+ text($("prep-status"),items.length+" reading and preparation items are listed. "+(items.length-reviewed)+" require cohort review. Module-only lists have no assigned due date; check Canvas.");
 }
 
 function renderProgramCalendar(data) {
  const dates=Array.isArray(data?.class_dates)?data.class_dates:[],
-       sessions=Array.isArray(data?.fall_2026_sessions)?data.fall_2026_sessions:[],
+       sessions=[...(data?.fall_2026_sessions??[]), ...(data?.course_sessions??[])],
        events=Array.isArray(data?.key_events)?data.key_events:[],
        payments=Array.isArray(data?.payment_dates)?data.payment_dates:[];
  const mode=$("schedule-date-filter"),today=todayChicago();
@@ -171,14 +171,16 @@ function renderProgramCalendar(data) {
    const node=elt("article","program-card");
    node.append(elt("strong","",d.title),elt("div","program-date",safeDate(d.start_date)+(d.start_date!==d.end_date?" – "+safeDate(d.end_date):"")));
    if(d.note)node.append(elt("p","",d.note));
-   const blocks=sessions.filter(x=>x.date>=d.start_date&&x.date<=d.end_date);
+   const blocks=sessions.filter(x=>x.date>=d.start_date&&x.date<=d.end_date)
+    .sort((a,b)=>a.date.localeCompare(b.date)||(a.start_time??"99:99").localeCompare(b.start_time??"99:99"));
    if(blocks.length){
     const details=elt("details","program-sessions");if(!all&&index===0)details.open=true;
-    details.append(elt("summary","","Fall 2026 course blocks"));
+    details.append(elt("summary","","Course blocks"));
     for(const b of blocks){
-     const weekday=new Date(b.date+"T12:00:00Z").getUTCDay()===5?"Fri":"Sat";
+     const weekday=new Intl.DateTimeFormat("en-US",{weekday:"short",timeZone:"UTC"}).format(new Date(b.date+"T12:00:00Z"));
+     const hours=b.start_time&&b.end_time?b.start_time+"–"+b.end_time:"Hours to confirm";
      const item=elt("div","program-session");
-     item.append(elt("span","",weekday+" "+b.start_time+"–"+b.end_time),elt("strong","",b.display_course));
+     item.append(elt("span","",weekday+" "+hours),elt("strong","",b.display_course??b.course_id));
      details.append(item);
     }
     node.append(details);
@@ -196,7 +198,7 @@ function renderProgramCalendar(data) {
   }));
  };
  mode.addEventListener("change",draw);draw();
- text($("schedule-status"),dates.length+" class date blocks through March 2028, with Fall 2026 course sections, travel, milestones and payment dates. All are subject to change.");
+ text($("schedule-status"),dates.length+" class date blocks through March 2028, with available course blocks, travel, milestones and payment dates. All are subject to change.");
 }
 
 function renderResources(data) {

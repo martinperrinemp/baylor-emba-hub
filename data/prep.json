@@ -1,10 +1,12 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "timezone": "America/Chicago",
   "records": [
     {
       "id": "ent-5342-module-1-00-favaro-k-autumn-2016-why-popular-strategies-always",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 1",
       "title": "Favaro, K. (Autumn 2016). “Why Popular Strategies Always Fade”",
       "prep_type": "article_or_reading",
@@ -22,6 +24,8 @@
     {
       "id": "ent-5342-module-1-01-porter-m-sept-2005-ceo-as-strategist",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 1",
       "title": "Porter, M. (Sept. 2005). “CEO as Strategist”",
       "prep_type": "article_or_reading",
@@ -39,6 +43,8 @@
     {
       "id": "ent-5342-module-1-02-rumelt-r-p-2022-build-a-strategy-that-addresses-yo",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 1",
       "title": "Rumelt, R. P. (2022). “Build a Strategy That Addresses Your Gnarliest Challenges”",
       "prep_type": "article_or_reading",
@@ -56,6 +62,8 @@
     {
       "id": "ent-5342-module-2-03-pisano-g-2015-you-need-an-innovation-strategy",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 2",
       "title": "Pisano, G. (2015). “You Need an Innovation Strategy”",
       "prep_type": "article_or_reading",
@@ -73,6 +81,8 @@
     {
       "id": "ent-5342-module-2-04-video-the-explainer-how-to-be-a-disruptor",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 2",
       "title": "VIDEO: “The Explainer: How to Be a Disruptor”",
       "prep_type": "video",
@@ -90,6 +100,8 @@
     {
       "id": "ent-5342-module-2-05-video-walls-and-moats-won-t-save-you-innovation-wi",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 2",
       "title": "VIDEO: “Walls and Moats Won’t Save You. Innovation Will”",
       "prep_type": "video",
@@ -107,6 +119,8 @@
     {
       "id": "ent-5342-module-2-06-de-jong-banholzer-laberge-2025-how-top-performers-",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 2",
       "title": "De Jong, Banholzer & LaBerge (2025). “How Top Performers Use Innovation to Grow Within and Beyond the Core”",
       "prep_type": "article_or_reading",
@@ -124,6 +138,8 @@
     {
       "id": "ent-5342-module-2-07-kim-mauborgne-2023-innovation-doesn-t-have-to-be-d",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 2",
       "title": "Kim & Mauborgne (2023). “Innovation Doesn't Have to Be Disruptive”",
       "prep_type": "article_or_reading",
@@ -141,6 +157,8 @@
     {
       "id": "ent-5342-module-2-08-current-event-article-instructor-to-post-sept-20",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 2",
       "title": "Current Event Article — instructor to post Sept. 20",
       "prep_type": "instructor_post_or_self_selected",
@@ -158,6 +176,8 @@
     {
       "id": "ent-5342-module-3-09-birkinshaw-j-summer-2025-will-ai-disrupt-your-busi",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 3",
       "title": "Birkinshaw, J. (Summer 2025). “Will AI Disrupt Your Business? Key Questions to Ask”",
       "prep_type": "article_or_reading",
@@ -175,6 +195,8 @@
     {
       "id": "ent-5342-module-3-10-wingate-burns-barney-summer-2025-why-ai-will-not-p",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 3",
       "title": "Wingate, Burns & Barney (Summer 2025). “Why AI Will Not Provide Sustainable Competitive Advantage”",
       "prep_type": "article_or_reading",
@@ -192,6 +214,8 @@
     {
       "id": "ent-5342-module-3-11-iny-de-brabandere-manly-fall-2024-how-to-drive-inn",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 3",
       "title": "Iny, de Brabandère & Manly (Fall 2024). “How to Drive Innovation with Generative AI”",
       "prep_type": "article_or_reading",
@@ -209,6 +233,8 @@
     {
       "id": "ent-5342-module-3-12-job-choudary-pidun-sprong-2026-look-for-new-ways-t",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 3",
       "title": "Job, Choudary, Pidun & Sprong (2026). “Look for New Ways to Create Value Using GenAI”",
       "prep_type": "article_or_reading",
@@ -226,6 +252,8 @@
     {
       "id": "ent-5342-module-3-13-video-the-first-principles-method-explained-by-elo",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 3",
       "title": "VIDEO: “The First Principles Method Explained by Elon Musk”",
       "prep_type": "video",
@@ -243,6 +271,8 @@
     {
       "id": "ent-5342-module-3-14-video-how-to-use-first-principles-thinking-for-bus",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 3",
       "title": "VIDEO: “How to Use First Principles Thinking for Business”",
       "prep_type": "video",
@@ -260,6 +290,8 @@
     {
       "id": "ent-5342-module-4-15-raffaelli-r-fall-2024-the-three-traps-that-stymie-",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 4",
       "title": "Raffaelli, R. (Fall 2024). “The Three Traps That Stymie Reinvention”",
       "prep_type": "article_or_reading",
@@ -277,6 +309,8 @@
     {
       "id": "ent-5342-module-4-16-harris-tayler-2019-don-t-let-metrics-undermine-you",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 4",
       "title": "Harris & Tayler (2019). “Don't Let Metrics Undermine Your Business”",
       "prep_type": "article_or_reading",
@@ -294,6 +328,8 @@
     {
       "id": "ent-5342-module-4-17-hollister-watkins-2018-too-many-projects",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 4",
       "title": "Hollister & Watkins (2018). “Too Many Projects”",
       "prep_type": "article_or_reading",
@@ -311,6 +347,8 @@
     {
       "id": "ent-5342-module-4-18-strebulaev-dang-2024-make-decisions-with-a-vc-mind",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 4",
       "title": "Strebulaev & Dang (2024). “Make Decisions with a VC Mindset”",
       "prep_type": "article_or_reading",
@@ -328,6 +366,8 @@
     {
       "id": "ent-5342-module-4-19-case-nike-inc",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 4",
       "title": "CASE: “Nike, Inc.”",
       "prep_type": "case",
@@ -345,6 +385,8 @@
     {
       "id": "ent-5342-module-4-20-current-nike-article-1-find-and-read",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 4",
       "title": "Current Nike article #1 — find and read",
       "prep_type": "instructor_post_or_self_selected",
@@ -362,6 +404,8 @@
     {
       "id": "ent-5342-module-4-21-current-nike-article-2-find-and-read",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 4",
       "title": "Current Nike article #2 — find and read",
       "prep_type": "instructor_post_or_self_selected",
@@ -379,6 +423,8 @@
     {
       "id": "ent-5342-module-4-22-current-event-article-instructor-to-post-sept-20",
       "course_id": "ENT 5342",
+      "term_id": "2026-fall",
+      "course_offering_id": "ent-5342-2026-fall",
       "module": "Module 4",
       "title": "Current Event Article — instructor to post Sept. 20",
       "prep_type": "instructor_post_or_self_selected",
@@ -396,6 +442,8 @@
     {
       "id": "mgt-5311-module-2-23-feuer-mastrogiovanni-2026-most-employees-don-t-tru",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 2",
       "title": "Feuer & Mastrogiovanni (2026), “Most Employees Don’t Trust…”",
       "prep_type": "article_or_reading",
@@ -413,6 +461,8 @@
     {
       "id": "mgt-5311-module-2-24-gallo-2026-how-ai-damages-work-relationships",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 2",
       "title": "Gallo (2026), “How AI Damages Work Relationships…”",
       "prep_type": "article_or_reading",
@@ -430,6 +480,8 @@
     {
       "id": "mgt-5311-module-3-25-buckingham-2022-designing-work-that-people-love",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 3",
       "title": "Buckingham (2022). “Designing Work that People Love”",
       "prep_type": "article_or_reading",
@@ -447,6 +499,8 @@
     {
       "id": "mgt-5311-module-3-26-van-vugt-sheng-andrews-2026-are-you-meeting-the",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 3",
       "title": "Van Vugt, Sheng, & Andrews (2026). “Are You Meeting the…”",
       "prep_type": "article_or_reading",
@@ -464,6 +518,8 @@
     {
       "id": "mgt-5311-module-3-27-neubert-chapter-5",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 3",
       "title": "Neubert — Chapter 5",
       "prep_type": "book_or_chapter",
@@ -481,6 +537,8 @@
     {
       "id": "mgt-5311-module-3-28-neubert-chapter-9",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 3",
       "title": "Neubert — Chapter 9",
       "prep_type": "book_or_chapter",
@@ -498,6 +556,8 @@
     {
       "id": "mgt-5311-module-3-29-leadership-case-boom-or-bust-for-blake",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 3",
       "title": "Leadership Case — Boom or Bust for Blake",
       "prep_type": "case",
@@ -515,6 +575,8 @@
     {
       "id": "mgt-5311-module-3-30-leadership-case-suggestions-for-sarah",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 3",
       "title": "Leadership Case — Suggestions for Sarah",
       "prep_type": "case",
@@ -532,6 +594,8 @@
     {
       "id": "mgt-5311-module-3-31-watch-dina-dwyer-owens-video-lecture",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 3",
       "title": "WATCH: Dina Dwyer-Owens video lecture",
       "prep_type": "video",
@@ -549,6 +613,8 @@
     {
       "id": "mgt-5311-module-4-32-gill-gilliland-2026-how-the-best-leaders-respond",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 4",
       "title": "Gill & Gilliland (2026). “How the Best Leaders Respond…”",
       "prep_type": "article_or_reading",
@@ -566,6 +632,8 @@
     {
       "id": "mgt-5311-module-4-33-epley-kumar-2019-how-to-design-an-ethical-org",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 4",
       "title": "Epley & Kumar (2019). “How to Design an Ethical Org…”",
       "prep_type": "article_or_reading",
@@ -583,6 +651,8 @@
     {
       "id": "mgt-5311-module-4-34-neubert-chapter-4",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 4",
       "title": "Neubert — Chapter 4",
       "prep_type": "book_or_chapter",
@@ -600,6 +670,8 @@
     {
       "id": "mgt-5311-module-4-35-neubert-chapter-6",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 4",
       "title": "Neubert — Chapter 6",
       "prep_type": "book_or_chapter",
@@ -617,6 +689,8 @@
     {
       "id": "mgt-5311-module-4-36-neubert-montanez-2020-virtue-as-a-framework",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 4",
       "title": "Neubert & Montanez (2020). “Virtue as a framework…”",
       "prep_type": "article_or_reading",
@@ -634,6 +708,8 @@
     {
       "id": "mgt-5311-module-4-37-watch-steve-angel-video-lecture",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 4",
       "title": "WATCH: Steve Angel video lecture",
       "prep_type": "video",
@@ -651,6 +727,8 @@
     {
       "id": "mgt-5311-module-5-38-dixon-2018-reinventing-customer-service",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 5",
       "title": "Dixon (2018). “Reinventing Customer Service”",
       "prep_type": "article_or_reading",
@@ -668,6 +746,8 @@
     {
       "id": "mgt-5311-module-5-39-clark-t-2026-how-to-avoid-a-false-start",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 5",
       "title": "Clark, T. (2026). “How to Avoid a False Start…”",
       "prep_type": "article_or_reading",
@@ -685,6 +765,8 @@
     {
       "id": "mgt-5311-module-5-40-neubert-chapter-15",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 5",
       "title": "Neubert — Chapter 15",
       "prep_type": "book_or_chapter",
@@ -702,6 +784,8 @@
     {
       "id": "mgt-5311-module-5-41-neubert-chapter-7-pp-146-156",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 5",
       "title": "Neubert — Chapter 7, pp. 146–156",
       "prep_type": "book_or_chapter",
@@ -719,6 +803,8 @@
     {
       "id": "mgt-5311-module-5-42-optional-video-canvas-video-15-minutes",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 5",
       "title": "OPTIONAL VIDEO: Canvas video (15 minutes)",
       "prep_type": "video",
@@ -736,6 +822,8 @@
     {
       "id": "mgt-5311-module-5-43-thakor-quinn-2018-creating-a-purpose-driven-org",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 5",
       "title": "Thakor & Quinn (2018), “Creating a Purpose-driven Org…”",
       "prep_type": "article_or_reading",
@@ -753,6 +841,8 @@
     {
       "id": "mgt-5311-module-5-44-blocker-cannon-zhang-2025-are-your-company-s",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 5",
       "title": "Blocker, Cannon, & Zhang (2025), “Are Your Company’s...”",
       "prep_type": "article_or_reading",
@@ -770,6 +860,8 @@
     {
       "id": "mgt-5311-module-6-45-galanski-2026-inspire",
       "course_id": "MGT 5311",
+      "term_id": "2026-fall",
+      "course_offering_id": "mgt-5311-2026-fall",
       "module": "Module 6",
       "title": "Galanski (2026). “Inspire”",
       "prep_type": "book_or_chapter",
@@ -787,6 +879,8 @@
     {
       "id": "qba-5330-module-1-01-week-1-getting-set-up",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 1",
       "title": "Week 1: Getting Set Up",
       "prep_type": "article_or_reading",
@@ -806,6 +900,8 @@
     {
       "id": "qba-5330-module-1-02-r-tutorial-how-to-install-r-and-rstudio",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 1",
       "title": "R Tutorial: How to Install R and RStudio",
       "prep_type": "video",
@@ -825,6 +921,8 @@
     {
       "id": "qba-5330-module-1-03-r-tutorial-rstudio-layout-tour",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 1",
       "title": "R Tutorial: RStudio Layout Tour",
       "prep_type": "video",
@@ -844,6 +942,8 @@
     {
       "id": "qba-5330-module-1-04-week-1-the-analytics-decision-cycle",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 1",
       "title": "Week 1: The Analytics Decision Cycle",
       "prep_type": "article_or_reading",
@@ -863,6 +963,8 @@
     {
       "id": "qba-5330-module-1-05-week-1-importing-data-identifying-variables-an",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 1",
       "title": "Week 1: Importing Data, Identifying Variables, and Creating a Graph",
       "prep_type": "article_or_reading",
@@ -882,6 +984,8 @@
     {
       "id": "qba-5330-module-1-06-r-tutorial-how-to-create-save-and-run-an-r-scr",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 1",
       "title": "R Tutorial: How to Create, Save, and Run an R Script in RStudio",
       "prep_type": "video",
@@ -901,6 +1005,8 @@
     {
       "id": "qba-5330-module-1-07-r-tutorial-customize-rstudio",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 1",
       "title": "R Tutorial: Customize RStudio",
       "prep_type": "video",
@@ -920,6 +1026,8 @@
     {
       "id": "qba-5330-module-1-08-r-tutorial-rstudio-working-directories-project",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 1",
       "title": "R Tutorial: RStudio Working Directories & Projects",
       "prep_type": "video",
@@ -939,6 +1047,8 @@
     {
       "id": "qba-5330-module-2-01-week-2-probability-concepts",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "Week 2: Probability Concepts",
       "prep_type": "article_or_reading",
@@ -958,6 +1068,8 @@
     {
       "id": "qba-5330-module-2-02-r-tutorial-working-with-objects",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "R Tutorial: Working with Objects",
       "prep_type": "video",
@@ -977,6 +1089,8 @@
     {
       "id": "qba-5330-module-2-03-r-tutorial-using-functions",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "R Tutorial: Using Functions",
       "prep_type": "video",
@@ -996,6 +1110,8 @@
     {
       "id": "qba-5330-module-2-04-r-tutorial-common-data-types-in-r",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "R Tutorial: Common Data Types in R",
       "prep_type": "video",
@@ -1015,6 +1131,8 @@
     {
       "id": "qba-5330-module-2-05-r-tutorial-using-packages",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "R Tutorial: Using Packages",
       "prep_type": "video",
@@ -1034,6 +1152,8 @@
     {
       "id": "qba-5330-module-2-06-r-tutorial-using-tidyverse",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "R Tutorial: Using Tidyverse",
       "prep_type": "video",
@@ -1053,6 +1173,8 @@
     {
       "id": "qba-5330-module-2-07-week-2-random-variables",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "Week 2: Random Variables",
       "prep_type": "article_or_reading",
@@ -1072,6 +1194,8 @@
     {
       "id": "qba-5330-module-2-08-r-tutorial-using-the-pipe-operator",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "R Tutorial: Using the Pipe Operator",
       "prep_type": "video",
@@ -1091,6 +1215,8 @@
     {
       "id": "qba-5330-module-2-09-r-tutorial-data-frames-and-tibbles",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "R Tutorial: Data Frames and Tibbles",
       "prep_type": "video",
@@ -1110,6 +1236,8 @@
     {
       "id": "qba-5330-module-2-10-r-tutorial-import-data-into-r",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "R Tutorial: Import Data into R",
       "prep_type": "video",
@@ -1129,6 +1257,8 @@
     {
       "id": "qba-5330-module-2-11-week-4-sampling-distributions-and-the-sample-m",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "Week 4: Sampling Distributions and the Sample Mean",
       "prep_type": "article_or_reading",
@@ -1148,6 +1278,8 @@
     {
       "id": "qba-5330-module-2-12-r-tutorial-sampling-distribution-of-the-sample",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "R Tutorial: Sampling Distribution of the Sample Mean",
       "prep_type": "video",
@@ -1167,6 +1299,8 @@
     {
       "id": "qba-5330-module-2-13-week-4-the-sampling-distribution-of-the-sample",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "Week 4: The Sampling Distribution of the Sample",
       "prep_type": "article_or_reading",
@@ -1186,6 +1320,8 @@
     {
       "id": "qba-5330-module-2-14-r-tutorial-sampling-distribution-of-a-sample-p",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "R Tutorial: Sampling Distribution of a Sample Proportion",
       "prep_type": "video",
@@ -1205,6 +1341,8 @@
     {
       "id": "qba-5330-module-2-15-week-4-bootstrap-sampling-distributions",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "Week 4: Bootstrap Sampling Distributions",
       "prep_type": "article_or_reading",
@@ -1224,6 +1362,8 @@
     {
       "id": "qba-5330-module-2-16-r-tutorial-ggplot2-basics",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "R Tutorial: ggplot2 Basics",
       "prep_type": "video",
@@ -1243,6 +1383,8 @@
     {
       "id": "qba-5330-module-2-17-week-5-confidence-intervals-for-a-proportion",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "Week 5: Confidence Intervals for a Proportion",
       "prep_type": "article_or_reading",
@@ -1262,6 +1404,8 @@
     {
       "id": "qba-5330-module-2-18-r-tutorial-confidence-interval-for-a-populatio",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "R Tutorial: Confidence Interval for a Population Proportion",
       "prep_type": "video",
@@ -1281,6 +1425,8 @@
     {
       "id": "qba-5330-module-2-19-week-5-confidence-intervals-for-a-mean",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "Week 5: Confidence Intervals for a Mean",
       "prep_type": "article_or_reading",
@@ -1300,6 +1446,8 @@
     {
       "id": "qba-5330-module-2-20-r-tutorial-confidence-interval-for-a-populatio",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "R Tutorial: Confidence Interval for a Population Mean",
       "prep_type": "video",
@@ -1319,6 +1467,8 @@
     {
       "id": "qba-5330-module-2-21-week-5-introduction-to-hypothesis-testing",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 2",
       "title": "Week 5: Introduction to Hypothesis Testing",
       "prep_type": "article_or_reading",
@@ -1338,6 +1488,8 @@
     {
       "id": "qba-5330-module-3-01-week-6-one-sample-hypothesis-tests",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 3",
       "title": "Week 6: One-Sample Hypothesis Tests",
       "prep_type": "article_or_reading",
@@ -1357,6 +1509,8 @@
     {
       "id": "qba-5330-module-3-02-r-tutorial-finding-p-values-for-a-one-proporti",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 3",
       "title": "R Tutorial: Finding P-Values for a One-Proportion Test",
       "prep_type": "video",
@@ -1376,6 +1530,8 @@
     {
       "id": "qba-5330-module-3-03-r-tutorial-one-sample-t-test",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 3",
       "title": "R Tutorial: One-Sample t-Test",
       "prep_type": "video",
@@ -1395,6 +1551,8 @@
     {
       "id": "qba-5330-module-3-04-week-6-two-sample-tests-for-independent-means",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 3",
       "title": "Week 6: Two-Sample Tests for Independent Means",
       "prep_type": "article_or_reading",
@@ -1414,6 +1572,8 @@
     {
       "id": "qba-5330-module-3-05-r-tutorial-two-sample-independent-t-test",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 3",
       "title": "R Tutorial: Two-Sample Independent t-Test",
       "prep_type": "video",
@@ -1433,6 +1593,8 @@
     {
       "id": "qba-5330-module-3-06-week-6-paired-comparisons",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 3",
       "title": "Week 6: Paired Comparisons",
       "prep_type": "article_or_reading",
@@ -1452,6 +1614,8 @@
     {
       "id": "qba-5330-module-3-07-r-tutorial-paired-t-test",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 3",
       "title": "R Tutorial: Paired t-test",
       "prep_type": "video",
@@ -1471,6 +1635,8 @@
     {
       "id": "qba-5330-module-3-08-week-7-analysis-of-variance-anova",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 3",
       "title": "Week 7: Analysis of Variance (ANOVA)",
       "prep_type": "article_or_reading",
@@ -1490,6 +1656,8 @@
     {
       "id": "qba-5330-module-3-09-r-tutorial-anova-f-test-and-tukey-hsd-post-hoc",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 3",
       "title": "R Tutorial: ANOVA F-Test and Tukey HSD Post Hoc Comparisons",
       "prep_type": "video",
@@ -1509,6 +1677,8 @@
     {
       "id": "qba-5330-module-3-10-week-7-research-design-bias-and-causality",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 3",
       "title": "Week 7: Research Design, Bias, and Causality",
       "prep_type": "article_or_reading",
@@ -1528,6 +1698,8 @@
     {
       "id": "qba-5330-module-3-11-week-7-the-project-oxygen-case-and-a-course-re",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 3",
       "title": "Week 7: The Project Oxygen Case and a Course Recap",
       "prep_type": "article_or_reading",
@@ -1547,6 +1719,8 @@
     {
       "id": "qba-5330-module-3-12-access-the-case-study-articles-using-the-instr",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 3",
       "title": "Access the case study articles using the instructor-provided Harvard Business Publishing link",
       "prep_type": "case_access",
@@ -1566,6 +1740,8 @@
     {
       "id": "qba-5330-module-4-01-week-8-correlation-and-the-least-squares-line",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 4",
       "title": "Week 8: Correlation and the Least-Squares Line",
       "prep_type": "article_or_reading",
@@ -1585,6 +1761,8 @@
     {
       "id": "qba-5330-module-4-02-r-tutorial-anova-f-test-and-tukey-hsd-post-hoc",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 4",
       "title": "R Tutorial: ANOVA F-Test and Tukey HSD Post Hoc Comparisons",
       "prep_type": "video",
@@ -1605,6 +1783,8 @@
     {
       "id": "qba-5330-module-4-03-week-8-interpreting-simple-regression-output",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 4",
       "title": "Week 8: Interpreting Simple Regression Output",
       "prep_type": "article_or_reading",
@@ -1624,6 +1804,8 @@
     {
       "id": "qba-5330-module-4-04-week-9-multiple-linear-regression",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 4",
       "title": "Week 9: Multiple Linear Regression",
       "prep_type": "article_or_reading",
@@ -1643,6 +1825,8 @@
     {
       "id": "qba-5330-module-4-05-r-tutorial-anova-f-test-and-tukey-hsd-post-hoc",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 4",
       "title": "R Tutorial: ANOVA F-Test and Tukey HSD Post Hoc Comparisons",
       "prep_type": "video",
@@ -1663,6 +1847,8 @@
     {
       "id": "qba-5330-module-4-06-week-9-categorical-predictors-in-regression",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 4",
       "title": "Week 9: Categorical Predictors in Regression",
       "prep_type": "article_or_reading",
@@ -1682,6 +1868,8 @@
     {
       "id": "qba-5330-module-4-07-week-10-regression-diagnostics",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 4",
       "title": "Week 10: Regression Diagnostics",
       "prep_type": "article_or_reading",
@@ -1701,6 +1889,8 @@
     {
       "id": "qba-5330-module-4-08-r-tutorial-anova-f-test-and-tukey-hsd-post-hoc",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 4",
       "title": "R Tutorial: ANOVA F-Test and Tukey HSD Post Hoc Comparisons",
       "prep_type": "video",
@@ -1721,6 +1911,8 @@
     {
       "id": "qba-5330-module-4-09-week-10-prediction-intervals-and-model-limitat",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 4",
       "title": "Week 10: Prediction Intervals and Model Limitations",
       "prep_type": "article_or_reading",
@@ -1740,6 +1932,8 @@
     {
       "id": "qba-5330-module-4-10-week-11-introduction-to-logistic-regression",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 4",
       "title": "Week 11: Introduction to Logistic Regression",
       "prep_type": "article_or_reading",
@@ -1759,6 +1953,8 @@
     {
       "id": "qba-5330-module-4-11-r-tutorial-anova-f-test-and-tukey-hsd-post-hoc",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 4",
       "title": "R Tutorial: ANOVA F-Test and Tukey HSD Post Hoc Comparisons",
       "prep_type": "video",
@@ -1779,6 +1975,8 @@
     {
       "id": "qba-5330-module-4-12-week-11-interpreting-and-using-logistic-regres",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 4",
       "title": "Week 11: Interpreting and Using Logistic Regression",
       "prep_type": "article_or_reading",
@@ -1798,6 +1996,8 @@
     {
       "id": "qba-5330-module-5-01-week-12-time-series-structure-trend-seasonalit",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 5",
       "title": "Week 12: Time Series Structure, Trend, Seasonality, and Naive Forecasts",
       "prep_type": "article_or_reading",
@@ -1817,6 +2017,8 @@
     {
       "id": "qba-5330-module-5-02-week-12-moving-averages-and-exponential-smooth",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 5",
       "title": "Week 12: Moving Averages and Exponential Smoothing",
       "prep_type": "article_or_reading",
@@ -1836,6 +2038,8 @@
     {
       "id": "qba-5330-module-5-03-week-12-regression-based-forecasting-accuracy-",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 5",
       "title": "Week 12: Regression-Based Forecasting, Accuracy, and Scenario Analysis",
       "prep_type": "article_or_reading",
@@ -1855,6 +2059,8 @@
     {
       "id": "qba-5330-module-6-01-week-13-introduction-to-linear-optimization",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 6",
       "title": "Week 13: Introduction to Linear Optimization",
       "prep_type": "article_or_reading",
@@ -1874,6 +2080,8 @@
     {
       "id": "qba-5330-module-6-02-week-13-binding-constraints-slack-and-sensitiv",
       "course_id": "QBA 5330",
+      "term_id": "2026-fall",
+      "course_offering_id": "qba-5330-2026-fall",
       "module": "Module 6",
       "title": "Week 13: Binding Constraints, Slack, and Sensitivity Analysis",
       "prep_type": "article_or_reading",

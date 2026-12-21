@@ -2,27 +2,19 @@
 
 **Updated: December 19, 2026.** This is an unofficial, student-maintained resource for the Baylor MBA in Dallas Class of 2028. The Hub's shared GitHub catalogs provide academic reference data; each student's private ChatGPT/Claude Project and Google Sheet preserve their own progress.
 
-## December 2026 owner decision
+## AI-first product direction
 
-- **Pilot: closed for roadmap sequencing.** The owner reports successful independent end-to-end testing. Do not interpret this as measured classmate adoption or proof that every account/plan supports Sheets writes.
-- **Active priority: Spring 2027 semester rollover** (previously priority 6). Reuse the existing Hub, student Projects, and private Sheets; preserve historical records.
-- **Deferred until evidence of further classmate interest:** (previously priorities 2–5) self-service deadline-change approvals and Discord alerts, Cohort Tips & Resources, Student Deals & Benefits, and homepage reorganization. The owner has been able to publish verified corrections independently; continue that manual process in the meantime.
-- Do not enable Cloudflare intake, launch new notifications, or create public student accounts to complete rollover.
+Canvas and current instructor guidance govern academic requirements. GitHub is the canonical shared catalog of public-safe coursework metadata. Each student uses their own ChatGPT or Claude assistant to retrieve coursework, compare deadlines and grading stakes, prepare for class, and make a study plan.
 
-## Now: Spring 2027 rollover
+The website is for AI onboarding, updated instructions, cohort resources and tools, class weekends, and travel logistics. A simple upcoming list may read from the same GitHub catalog. Keep academic maintenance in GitHub and official coursework in Canvas. Keep personal progress, availability, and calendar information in student-owned services.
 
-**Owner-approved implementation details:** [Spring rollover decisions](ROLLOVER-IMPLEMENTATION-DECISIONS.md). Five trimesters: **Fall 2026 → Spring 2027 → Summer 2027 → Fall 2027 → Spring 2028 (graduation term)**. The owner confirms that final approval of imported records will mean **verified against the materials they supplied**, not independently checked against live Canvas. The term-aware import and assignment knowledge extensions are still **pending implementation**. Existing website is a read-only academic dashboard; the requested Courses → Active / Previous presentation is a scoped rollover change.
+## Now — Spring 2027 rollover
 
-| Sequence | Workstream | Acceptance criterion |
-| --- | --- | --- |
-| **1. Source intake** | Collect current, student-authorized Spring syllabi, course schedules, assignments and prep instructions. | All new course offerings and the first upcoming class weekend are mapped; unknown or conflicting details explicitly flagged. No automated Canvas access. |
-| **2. Term-aware catalog** | Introduce stable `term_id` and course-offering identity where necessary; tag Fall records without changing IDs. | Active Spring term can be selected while older semesters, history, and private progress stay intact. |
-| **3. Assignment guidance and freshness** | Extend the import model for shareable summaries of assignment purpose/instructions, deliverables, grading criteria/weights, scope/exclusions, and source-specific dates. | AI can answer a grounded assignment question, distinguish absent from outdated information, and explain which sections were later removed. **Not implemented yet.** See [Semester Import](SEMESTER-IMPORT.md). |
-| **4. Calendar and public view** | Import Spring assignment/prep records and course-session mapping; add current-term/default filters, preserve history, and refresh any downloadable academic materials. | Upcoming and past views agree with the canonical JSON and the next class weekend's course-specific preparation. |
-| **5. Student tracker continuity** | Refresh the blank starter for new students; existing students approve a per-conversation missing-ID reconciliation. | Existing private statuses are not overwritten, no historical IDs are removed, and missing rows are appended with blank statuses only after authorization. No background sync claim. |
-| **6. QA and publication** | Check against current course guidance, run data/app tests, review changes, advance manifest revision, publish, and verify the live Hub. | Multiple test cases cover old/new term filtering, cancelled assignments, a revised grading/scope note, provenance dates, and one returning student's non-destructive private-sheet reconciliation. |
+1. Review the Phase 1 corrections and the trimester import validation. Keep Fall active until the owner authorizes the Spring release.
+2. Follow the [manual import runbook](SEMESTER-IMPORT.md) to prepare owner-reviewed course sessions, assignments, prep, grading information, and AI policies. Preserve the Fall IDs and change history.
+3. Use the updated [assistant instructions](../cloudflare/public/downloads/EMBA-Agent-Instructions.txt) to answer an inclusive date-range and class question, explain the grading basis, and prepare for the next relevant weekend. The owner will use their existing assistant and private tracker in normal EMBA coursework and report gaps as they arise.
 
-**First useful milestone:** correctly show the courses and preparation for the scheduled January 8–9, 2027 class weekend, with current sources and any unverified details clearly identified. That weekend's date is already in `data/program-calendar.json`; Spring course-session and assignment details still require import.
+The published design covers five trimesters from Fall 2026 through Spring 2028. The AI-first direction governs the student experience. Active and previous term selection lives in the assistant workflow, with a simple logistics view on the website. The earlier [design decisions](ROLLOVER-IMPLEMENTATION-DECISIONS.md) still govern catalog identity, source review, approval, and history.
 
 ## Deferred backlog (do not block rollover)
 
@@ -31,7 +23,8 @@
 | 2 | Self-service deadline-change approvals and optional cohort Discord alerts | More than owner-maintained corrections are needed or classmates request change submissions. |
 | 3 | Cohort Tips & Resources knowledge base | Students show interest in contributing and maintaining reusable study material. |
 | 4 | Student Deals & Benefits | There is demonstrated interest and a maintainer for expiring offers. |
-| 5 | Resource-first homepage reorganization | Classmate usage and feedback justify added navigation/content. |
+| 5 | Website redesign and advanced academic filtering | Revisit only if student use warrants it. |
+| — | New Canvas, calendar, and student-data integrations | Defer while the existing assistant and student-owned services meet the need. |
 
 Maintain the existing GitHub Issue correction path and manual owner updates; reports never auto-publish. Keep `INTAKE_ENABLED=false`.
 

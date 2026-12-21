@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EMBA trimester registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "program",
+    "period_type",
+    "active_term_id",
+    "terms"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "program": {
+      "type": "string"
+    },
+    "period_type": {
+      "const": "trimester"
+    },
+    "active_term_id": {
+      "type": "string",
+      "pattern": "^20[0-9]{2}-(fall|spring|summer)$"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "terms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label",
+          "status",
+          "start_date",
+          "end_date",
+          "graduation_term"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^20[0-9]{2}-(fall|spring|summer)$"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 3
+          },
+          "status": {
+            "enum": [
+              "active",
+              "previous",
+              "planned"
+            ]
+          },
+          "start_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "end_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "graduation_term": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}
