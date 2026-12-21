@@ -1806,6 +1806,243 @@
       "ai_policy_ids": [
         "acc-5305-2027-spring-course-ai-policy"
       ]
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-first-assignment",
+      "title": "First Assignment",
+      "assignment_type": "Essay",
+      "module": null,
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-02-06T13:30:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 100,
+          "course_weight_percent": 10,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "10 * 1",
+          "weight_assumptions": "Canvas currently lists one item in this weighted group; projected course contribution assumes no additional items or changes to group weights. Syllabus conflicts; use the Canvas snapshot provisionally.",
+          "criteria": []
+        },
+        "instructions_summary": "Choose a policy affecting a marketplace and analyze it in a short essay. Include graphs labeling relevant variables.",
+        "deliverables": [
+          "Short analytical essay",
+          "Properly labeled economic graphs"
+        ]
+      },
+      "field_reviews": {
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "ECO 5340 Canvas assignment guidelines supplied by enrolled maintainer, December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "ECO 5340 Canvas assignment guidelines supplied by enrolled maintainer, December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "note": "Canvas gradebook is the owner's preferred planning source pending instructor reconciliation of inconsistent syllabus grading and dates."
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-quiz-1",
+      "title": "Quiz 1",
+      "assignment_type": "Quiz",
+      "module": null,
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-02-06T13:30:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 100,
+          "course_weight_percent": 30,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "30 * 1",
+          "weight_assumptions": "Canvas currently lists one item in this weighted group; projected course contribution assumes no additional items or changes to group weights. Syllabus conflicts; use the Canvas snapshot provisionally.",
+          "criteria": []
+        }
+      },
+      "field_reviews": {
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "note": "Canvas gradebook is the owner's preferred planning source pending instructor reconciliation of inconsistent syllabus grading and dates."
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-major-project",
+      "title": "Module 5: Major Project",
+      "assignment_type": "Project",
+      "module": "Module 5",
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-03-06T13:30:00-06:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": null,
+          "course_weight_percent": 30,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "30 * 1",
+          "weight_assumptions": "Canvas currently lists one item in this weighted group; projected course contribution assumes no additional items or changes to group weights. Syllabus conflicts; use the Canvas snapshot provisionally.",
+          "criteria": []
+        },
+        "instructions_summary": "Develop a case study of a business or market situation using supply and demand analysis, consumer choice analysis, or both. Correct use of economic tools and presentation quality matter.",
+        "deliverables": [
+          "Case study"
+        ]
+      },
+      "field_reviews": {
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "instructions": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "ECO 5340 Canvas assignment guidelines supplied by enrolled maintainer, December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "deliverables": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignment_guidelines",
+          "source_reference": "ECO 5340 Canvas assignment guidelines supplied by enrolled maintainer, December 20, 2026.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "note": "Canvas gradebook is the owner's preferred planning source pending instructor reconciliation of inconsistent syllabus grading and dates."
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-quiz-2",
+      "title": "Quiz 2",
+      "assignment_type": "Quiz",
+      "module": null,
+      "record_status": "active",
+      "verification_status": "verified",
+      "source_type": "student_supplied_canvas_assignments",
+      "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+      "last_verified_at": "2026-12-20",
+      "submission_due_at": "2027-04-10T09:00:00-05:00",
+      "official_due_at": null,
+      "presentation_at": null,
+      "guidance": {
+        "grading": {
+          "total_points": 100,
+          "course_weight_percent": 30,
+          "course_weight_basis": "derived_estimate",
+          "weight_formula": "30 * 1",
+          "weight_assumptions": "Canvas currently lists one item in this weighted group; projected course contribution assumes no additional items or changes to group weights. Syllabus conflicts; use the Canvas snapshot provisionally.",
+          "criteria": []
+        }
+      },
+      "field_reviews": {
+        "dates": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        },
+        "grading": {
+          "verification_status": "verified",
+          "review_basis": "owner_verified_against_supplied_materials",
+          "source_type": "student_supplied_canvas_assignments",
+          "source_reference": "ECO 5340 Canvas gradebook and assignment summary supplied and selected by enrolled maintainer on December 20, 2026; conflicts with syllabus grading and milestones remain unresolved.",
+          "source_issued_at": null,
+          "last_checked_at": "2026-12-20",
+          "effective_at": null
+        }
+      },
+      "note": "Canvas gradebook is the owner's preferred planning source pending instructor reconciliation of inconsistent syllabus grading and dates."
     }
   ],
   "status": "active_records_student_attested_fall_2026",

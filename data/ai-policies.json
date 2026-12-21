@@ -98,6 +98,32 @@
         "last_checked_at": "2026-12-20",
         "effective_at": null
       }
+    },
+    {
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "id": "eco-5340-2027-spring-course-ai-policy",
+      "policy_scope": "course",
+      "verification_status": "needs_verification",
+      "verified_permission": false,
+      "source_type": "syllabus",
+      "source_reference": "ECO 5340 Spring 2027 syllabus supplied by enrolled maintainer and selected for class dates and readings on December 20, 2026.",
+      "last_verified_at": null,
+      "title": "ECO 5340 — AI assignment permission not established",
+      "captured_guidance": "The supplied syllabus refers to the Honor Code but provides no specific authorization for AI-assisted coursework. Limit the assistant to administrative planning until instructor permission is clarified.",
+      "allowed_uses_captured": [],
+      "restricted_uses_captured": [],
+      "open_questions": "Ask the instructor whether and for which tasks AI assistance is permitted. Do not infer permission from silence.",
+      "field_review": {
+        "verification_status": "needs_verification",
+        "review_basis": "not_checked",
+        "source_type": "syllabus",
+        "source_reference": "ECO 5340 Spring 2027 syllabus supplied by enrolled maintainer and selected for class dates and readings on December 20, 2026.",
+        "source_issued_at": null,
+        "last_checked_at": null,
+        "effective_at": null
+      }
     }
   ],
   "guidance": "Unverified student-prepared summaries are ONLY leads to be confirmed. They are not permission to use AI. A useful AI tool is not automatically permitted for assessed coursework. Assignment-specific current instructor/Canvas rules supersede this catalog. Unlisted assignments, including all MGT and QBA work in this snapshot, have UNKNOWN AI-use permissions; never infer approval."

@@ -1,4 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "alerts": []
+  "alerts": [
+    {
+      "id": "eco-5340-2027-spring-syllabus-canvas-conflict",
+      "course_id": "ECO 5340",
+      "term_id": "2027-spring",
+      "course_offering_id": "eco-5340-2027-spring",
+      "urgent": false,
+      "verification_status": "conflicted",
+      "summary": "ECO 5340 syllabus and Canvas disagree on textbooks, chapter readings, graded assignments, quiz schedule, and course weights. Owner selected syllabus textbooks, readings and January 9 ungraded diagram, and Canvas dates and weighted groups for currently listed graded work. Syllabus also mentions a March 6 firm assignment, March 5 quiz, and April 10 group presentations; do not treat these as additional confirmed assignments without instructor clarification. Check current Canvas and instructor guidance. AI permission is not established."
+    }
+  ]
 }
