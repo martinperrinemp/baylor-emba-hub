@@ -7,7 +7,7 @@
 - **Student workflow.** ChatGPT or Claude reads the shared feeds and helps with date ranges, grading stakes, class-weekend preparation, and study planning. Personal progress and calendars stay in student-owned services.
 - **Website.** Use it for AI setup and instruction updates, cohort resources and tools, class weekends, travel, and an optional simple upcoming list sourced from GitHub.
 
-Begin with the [manual Spring import runbook](SEMESTER-IMPORT.md) and use the [current assistant instructions](../cloudflare/public/downloads/EMBA-Agent-Instructions.txt). The owner supplies authorized sources, reviews the public-safe records, and is the initial user through their normal EMBA routine. Keep Spring activation tied to an explicitly approved import and keep the baseline guide CI repair in PR #22 separate.
+Begin with the [manual Spring import runbook](SEMESTER-IMPORT.md) and follow the [two-part onboarding instructions](START-HERE.md). The owner supplies authorized sources, reviews the public-safe records, and is the initial user through their normal EMBA routine. Keep Spring activation tied to an explicitly approved import and keep the baseline guide CI repair in PR #22 separate.
 
 The sections below record earlier milestones and decisions. The [roadmap](ROADMAP.md) governs current work.
 
@@ -34,7 +34,7 @@ Website source was reworked for [official Baylor Green (#154734) and University 
 
 ## OCTOBER 17 — THREE-PLATFORM STARTER-KIT POLISH
 
-Per owner feedback: Step 1 now explicitly says to rename the newly copied Google Sheet to **EMBA Personal Progress** in the copy dialog before saving. Step 2 describes **EMBA-Agent-Instructions.txt** as plain text to paste into a ChatGPT/Claude **Project instructions** field or Gemini **Gem instructions** during Step 3, not software. Step 3 has three prominent dedicated setup guide buttons; example prompts are extra, not a mandatory step.
+Historical setup, superseded by the current quickstart above. Step 1 explicitly says to rename the newly copied Google Sheet to **EMBA Personal Progress** in the copy dialog before saving. Step 2 describes **EMBA-Agent-Instructions.txt** as plain text to paste into a ChatGPT/Claude **Project instructions** field or Gemini **Gem instructions** during Step 3, not software. Step 3 has three prominent dedicated setup guide buttons; example prompts are extra, not a mandatory step.
 
 New `docs/SETUP-GEMINI.md` explains Gemini Gems (Google may transition them to skills from Nov 2026), how eligible Google AI Pro and Gemini in Sheets editing work, and limitations of autonomous **regular Gem-chat** Sheet writes. Google 2026 student promotion provides **12 months of Google AI Pro** for eligible U.S. college students (verify via SheerID, personal Google account and payment method required, redeem by Dec 31, automatically paid after if not cancelled). Advertise only as eligible offer, not an automatic Baylor benefit. Paid ChatGPT/Claude/Gemini recommended for best available integrations; no payment guarantees direct chat writes.
 

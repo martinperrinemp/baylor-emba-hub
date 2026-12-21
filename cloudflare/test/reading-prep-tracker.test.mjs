@@ -49,8 +49,8 @@ test("existing ChatGPT and Claude setups gain reading checks without losing assi
     assert.match(prompt, /Last Updated/);
     assert.match(prompt, /approval|permission/);
   }
-  assert.match(chatgpt, /If the Instructions field rejects the full file/);
-  assert.match(claude, /does not fit in the Claude Project Instructions field/);
+  assert.match(chatgpt, /upload the unchanged file to Project Sources/);
+  assert.match(claude, /upload the unchanged file to Project Knowledge/);
   assert.match(chatgpt, /Three tabs: START HERE, Progress, and Reading & Prep/);
   assert.match(claude, /three tabs: START HERE, Progress, and Reading & Prep/);
 });
@@ -78,4 +78,21 @@ test("planning includes upcoming work in a planned term before activation", () =
   assert.match(agent, /Include matching work from planned trimesters even before activation/);
   assert.match(agent, /active-term default only for undated work/);
   assert.match(agent, /gradebook timestamp for an in-class activity/);
+});
+
+test("two-part setup uses the shared downloads and keeps an upgrade route", () => {
+  const short = publicRead("downloads/EMBA-Project-Instructions.txt");
+  assert.match(short, /^You are my private Baylor EMBA 2028 planning assistant\./);
+  assert.match(short, /read and follow the complete EMBA-Agent-Instructions.txt/);
+  assert.match(short, /successfully wrote and reread it/);
+  for (const path of ["index.html", "guides/chatgpt-manual.html", "guides/claude-manual.html"]) {
+    assert.match(publicRead(path), /href="\/downloads\/EMBA-Agent-Instructions\.txt"/);
+    assert.match(publicRead(path), /href="\/downloads\/EMBA-Project-Instructions\.txt"/);
+  }
+  assert.match(publicRead("index.html"), /id="copy-project-instructions"/);
+  assert.match(publicRead("index.html"), /Keep your Project and private Sheet/);
+  for (const prompt of [chatgpt, claude]) {
+    assert.match(prompt, /EMBA-Project-Instructions\.txt/);
+    assert.match(prompt, /fresh Project chat/);
+  }
 });

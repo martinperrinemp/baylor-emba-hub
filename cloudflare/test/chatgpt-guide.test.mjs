@@ -42,8 +42,8 @@ test("copy button copies identical bytes from the downloadable prompt", async ()
   assert.match(prompt, /8\. TEST A NEW CHAT AND THE HUB DATES/);
   assert.match(prompt, /Read the TEST-001 Status and Last Updated cells back immediately/i);
   assert.doesNotMatch(prompt, /connect Google Drive AND Google Sheets/);
-  assert.match(prompt, /4a\. COPY THE EXACT INSTRUCTIONS/);
-  assert.match(prompt, /4b\. SAVE PROJECT INSTRUCTIONS/);
+  assert.match(prompt, /4a\. UPLOAD THE COMPLETE SOURCE/);
+  assert.match(prompt, /4b\. SAVE THE SHORT PROJECT INSTRUCTIONS/);
   assert.match(prompt, /"back": confirm/);
   assert.match(prompt, /Google Drive app/);
   assert.match(projectInstructions, /raw\.githubusercontent\.com\/martinperrinemp\/baylor-emba-hub\/main\/data\/assignments\.json/);
