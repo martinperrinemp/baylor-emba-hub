@@ -17,7 +17,7 @@ test("guided Claude page is concise, accessible without JavaScript, and has a ma
   assert.equal((page.match(/class="guide-step"/g) ?? []).length, 3);
   assert.match(page, /Baylor EMBA · 2028 Cohort/);
   assert.doesNotMatch(page, /\b(?:ChatGPT|Gemini|Dallas)\b/i);
-  assert.match(page, /href="\/guides\/claude-manual"/);
+  assert.match(page, /href="\/guides\/claude-manual\.html"/);
   assert.match(manual, /Full written Claude setup guide/);
   assert.match(manual, /How Claude finds the real dates/);
   assert.match(page, /<ol class="guide-steps guided-short">/);
