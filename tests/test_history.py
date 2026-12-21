@@ -25,6 +25,7 @@ class HistoryTests(unittest.TestCase):
         tagged = catalog()
         original = deepcopy(tagged)
         for name, key in (("assignments", "records"), ("prep", "records"), ("ai-policies", "policies")):
+            original[name][key] = [record for record in original[name][key] if record["term_id"] == "2026-fall"]
             for record in original[name][key]:
                 del record["term_id"], record["course_offering_id"]
         check_transition(original, tagged)
