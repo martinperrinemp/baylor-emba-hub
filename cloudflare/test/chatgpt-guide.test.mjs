@@ -17,7 +17,7 @@ test("guided ChatGPT page is concise, accessible without JavaScript, and has a m
   assert.equal((page.match(/class="guide-step"/g) ?? []).length, 3);
   assert.match(page, /Baylor EMBA · 2028 Cohort/);
   assert.doesNotMatch(page, /\b(?:Claude|Gemini|Dallas)\b/i);
-  assert.match(page, /href="\/guides\/chatgpt-manual"/);
+  assert.match(page, /href="\/guides\/chatgpt-manual\.html"/);
   assert.match(manual, /Full written ChatGPT setup guide/);
   assert.match(manual, /Where ChatGPT finds deadlines/);
   assert.match(page, /<ol class="guide-steps guided-short">/);
