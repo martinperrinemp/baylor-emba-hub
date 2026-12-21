@@ -237,6 +237,17 @@ async function loadFile(name) {
  return res.json();
 }
 async function boot(){
+ const copyProject = $("copy-project-instructions");
+ copyProject.hidden = false;
+ copyProject.addEventListener("click", async () => {
+  try {
+   const response = await fetch($("project-instructions-download").href);
+   if (!response.ok) throw new Error("Download unavailable");
+   await copyToClipboard(await response.text(), "Project instructions", "project-copy-status");
+  } catch {
+   text($("project-copy-status"), "Open the short instructions download and copy its text.");
+  }
+ });
  $("copy-correction").addEventListener("click",()=>copyToClipboard(CORRECTION,"Correction template"));
  const [manifest,assignments,prep,program,resources,policies,changes,alerts]=await Promise.allSettled([
   loadFile("manifest.json"),loadFile("assignments.json"),loadFile("prep.json"),loadFile("program-calendar.json"),loadFile("resources.json"),loadFile("ai-policies.json"),loadFile("changes.json"),loadFile("open-alerts.json")

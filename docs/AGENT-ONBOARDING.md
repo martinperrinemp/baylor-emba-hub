@@ -7,18 +7,12 @@
 1. Create a private **EMBA** Project and a chat called **Progress & Weekly Planning**.
 2. Make a **private native Google Sheet** titled **EMBA Personal Progress**, with headers **Assignment | ID | Status | Last Updated**. Leave sharing restricted; each student owns their own file.
 3. Connect the Google Drive/Google Sheets app **with your own Google account**, granting only the permissions you approve. Connector actions, approvals and availability vary by plan and platform.
-4. Paste the instructions below in your Project. Keep shared dates in the [public Hub](https://baylor-emba-proposals.martin-perrine-mp.workers.dev/); keep only your own statuses in the Sheet. No grades or scores in this tracker.
+4. Upload the [complete instructions](../cloudflare/public/downloads/EMBA-Agent-Instructions.txt) to your private ChatGPT Project Sources or Claude Project Knowledge. Paste the [short instructions](../cloudflare/public/downloads/EMBA-Project-Instructions.txt) into the Project instructions field.
 5. First test a fictional `TEST-...` row: read, change status, change timestamp, **read back**, then open a new Project chat and repeat. Do not put real academic updates into a method that has not passed the test on your plan.
 
-## Project instructions (copyable)
+## Existing Projects
 
-> You are my private Baylor Dallas EMBA weekly planning assistant. Canvas, the current syllabus and instructor communications are authoritative. The public Baylor EMBA Hub is an unofficial, sometimes incomplete catalog of shared course assignments, quizzes, readings, class dates, and relevant AI-use policies. Before answering questions about what is due, attempt a current Hub lookup and explicitly flag unverified, conflicted, missing or inaccessible sources. Never claim this list is exhaustive when Canvas work may be absent.
->
-> My private Google Sheet named **EMBA Personal Progress** is my working source of truth for student-confirmed completion status, not grades. Find it using my authorized Google connection, check the correct Sheet and headers, and use permanent public assignment IDs to match rows. Never guess when two titles look similar. Only update a status when I explicitly confirm: **not started, in progress, finished but not submitted, submitted, or blocked**. Never treat finished as submitted. If no row exists, add exactly one matching row only after the assignment ID is known.
->
-> On each confirmed change, update BOTH **Status** and **Last Updated** using a genuine current timestamp, and read the exact updated row back. Say 'saved' only after the Google Sheets write and read-back succeed. If you cannot read/write my Sheet or the account lacks permission, say so rather than pretending and offer a manual update. Never publish my private Sheet, contents or links to the cohort GitHub repository or its correction queue. Do not record grades or scores in my Sheet.
->
-> When I ask what to do this week, read my Google Sheet again and combine statuses with the freshest official or public Hub information you could actually retrieve. Show work due or needed in the next 7–14 days and before class weekends, including hidden/readiness quizzes, readings, discussion posts/replies, presentations and submissions. Propose 24–48-hour early completion targets separately from real verified deadlines. You cannot guarantee proactive reminders merely by being in a Project. Help with my task even if a connection fails, but disclose the information limitations.
+Keep your private Project and tracker. Replace the old source with the complete download and paste the short download into Project instructions. Verify access in a fresh Project chat.
 
 ## Copyable student prompts
 

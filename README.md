@@ -14,7 +14,7 @@ The student-led Hub has been refreshed with the **official Baylor Green (#154734
 
 ## Three-platform student setup — October 17, 2026
 
-The three-step [EMBA Hub](https://baylor-emba-proposals.martin-perrine-mp.workers.dev/) now instructs students to **rename their private Google Sheet copy** to `EMBA Personal Progress` before saving; download the plain-text [Agent Instructions](cloudflare/public/downloads/EMBA-Agent-Instructions.txt) for use **inside their AI's instructions settings** during setup; then choose the prominent [ChatGPT](docs/SETUP-CHATGPT.md), [Claude](docs/SETUP-CLAUDE.md), or new [Gemini](docs/SETUP-GEMINI.md) guide. [Example prompts](cloudflare/public/downloads/EMBA-Common-Prompts.txt) are optional extras.
+Follow the [onboarding quickstart](docs/START-HERE.md). Upload the [complete instructions](cloudflare/public/downloads/EMBA-Agent-Instructions.txt) to your private ChatGPT Project Sources or Claude Project Knowledge. Paste the [short instructions](cloudflare/public/downloads/EMBA-Project-Instructions.txt) into the Project instructions field.
 
 Paid versions are recommended for the best chance of connected Google Sheets edits, but this depends on features and permissions and is **not guaranteed**. Eligible U.S. college students may receive 12 months of [Google AI Pro at no cost](https://gemini.google/us/students/) under Google's offer terms, with enrollment verification, payment method and Dec 31, 2026 redemption deadline. Gemini's regular Gem chat is not equivalent to Gemini in Sheets, which may require the student to review/apply an edit.
 
@@ -22,7 +22,7 @@ Paid versions are recommended for the best chance of connected Google Sheets edi
 
 ## New: Classmate starter kit (October 17, 2026)
 
-**Three steps:** [Make your own blank progress Sheet](https://docs.google.com/spreadsheets/d/1PmvyTZAUdKsK27lK45FF8lXPSCMwpctZ-Cuy4_17bwc/copy); [download the EMBA agent personality and rules](cloudflare/public/downloads/EMBA-Agent-Instructions.txt); follow [ChatGPT setup](docs/SETUP-CHATGPT.md) or [Claude setup](docs/SETUP-CLAUDE.md). There is also a [prompt pack](cloudflare/public/downloads/EMBA-Common-Prompts.txt) and [one-page quickstart](docs/START-HERE.md).
+**Three steps:** [Make your own blank progress Sheet](https://docs.google.com/spreadsheets/d/1PmvyTZAUdKsK27lK45FF8lXPSCMwpctZ-Cuy4_17bwc/copy); [install the two instruction files](docs/START-HERE.md); follow [ChatGPT setup](docs/SETUP-CHATGPT.md) or [Claude setup](docs/SETUP-CLAUDE.md). There is also a [prompt pack](cloudflare/public/downloads/EMBA-Common-Prompts.txt) and [one-page quickstart](docs/START-HERE.md).
 
 The master Sheet is Google-confirmed shared as ANYONE / READER with no personal scores or status values. Each student makes a copy under their own Google account and keeps personal progress private. The Get Started area and direct text downloads are implemented in website source; live Cloudflare deployment still needs a post-merge check. ChatGPT Free / Claude Free Google Sheet writes are NOT verified yet; each guide provides a manual fallback.
 

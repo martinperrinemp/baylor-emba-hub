@@ -230,3 +230,5 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
 @media(prefers-reduced-motion:reduce){
  .nav nav a,.btn{transition:none}
 }
+
+#copy-project-instructions[hidden]{display:none}

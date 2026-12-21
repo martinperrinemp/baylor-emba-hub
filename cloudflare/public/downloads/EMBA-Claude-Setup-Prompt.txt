@@ -30,7 +30,6 @@ FACTS YOU NEED
 - Allowed Status values: Not started (only when confirmed), In progress, Finished not submitted, Submitted, Blocked.
 - The Sheet holds statuses only: no grades, points, personal names, or private Canvas links. Due dates are NOT in the Sheet; they come from the Hub.
 - Claude Project name: EMBA Planner.
-- The assistant instructions text is at: https://baylor-emba-proposals.martin-perrine-mp.workers.dev/downloads/EMBA-Agent-Instructions.txt (plain text, not software). The Hub also has a "Copy full text" button under Step 2.
 - Canvas, syllabi, and instructors always take priority over the Hub and over you.
 
 THE STEPS (do them in this order)
@@ -43,16 +42,11 @@ THE STEPS (do them in this order)
 
 4. Get the instructions into the Project. This has two parts. Do 4a, wait for me, then 4b.
 
-4a. Get the text to copy.
-- Try to open https://baylor-emba-proposals.martin-perrine-mp.workers.dev/downloads/EMBA-Agent-Instructions.txt
-- If you can read it, show me the ENTIRE text, word for word, inside ONE code block, with nothing before the first line and nothing after the last line inside the block. Do not summarize, shorten, reword, fix, or add anything. Then tell me: "Click the Copy button at the top right of that box. Reply 'copied' when done." Also tell me the first words and the last words of the text so I can check my paste is complete.
-- If you cannot open the file, or you cannot show all of it, do NOT write the instructions from memory or make anything up. Instead give me both of these options: (1) on the Hub (the link above), under Step 2, click "Or copy full text"; (2) open the .txt link above in a new tab, press Ctrl+A (Windows) or Cmd+A (Mac) to select everything, then Ctrl+C or Cmd+C to copy. Reply "copied" when done.
-- Wait for me to say "copied".
+4a. UPLOAD THE COMPLETE SOURCE
+Ask me to download https://baylor-emba-proposals.martin-perrine-mp.workers.dev/downloads/EMBA-Agent-Instructions.txt and upload the unchanged file to Project Knowledge in my private EMBA Planner. Wait for "done" and ask me to confirm the filename appears. If upload is unavailable, disclose that limitation and explain that a complete setup cannot yet be verified.
 
-4b. Save it in the Project. Give me ONE direction, in this form: "Open EMBA Planner (claude.ai/projects, then click EMBA Planner). Find Instructions (usually on the right side; it may say 'Set project instructions' or show a pencil or + icon). Click it, paste what you copied, then click Save instructions. Reply 'done' and tell me the first words you see in the box." Remind me to use the Instructions box, not the project description or name.
-- Check that the first words I report match the start of the text. If not, ask me to paste again.
-- If the full permanent text does not fit in the Claude Project Instructions field, DO NOT truncate or invent substitute instructions. Tell me to download the exact EMBA-Agent-Instructions.txt file from the Hub and upload it into my PRIVATE Project Knowledge/Files area if that control exists. Put this short reference in Project Instructions: "Follow the entire attached EMBA-Agent-Instructions.txt as the governing policy for this private EMBA Planner. Read that source and freshly accessible public Hub data for every planning session; check my authorized private Sheet for confirmed statuses. Never invent dates or claim unsaved edits." Verify the full file was attached and check in a NEW Project chat whether Claude can read and apply the Reading & Prep and assignment submission status rules. If file upload is unavailable, disclose the limitation rather than claiming equivalent setup.
-- Then tell me how to come back to this setup chat: "Go to claude.ai, look under Recents in the left sidebar, and open this chat. It should be near the top." Wait for "back" or "done".
+4b. SAVE THE SHORT PROJECT INSTRUCTIONS
+Ask me to click "Copy project instructions" under Get Started on the Hub or download https://baylor-emba-proposals.martin-perrine-mp.workers.dev/downloads/EMBA-Project-Instructions.txt and copy its full text. Paste that short text into Set project instructions and save it. The temporary setup prompt stays in this setup chat. Confirm the saved text starts with "You are my private Baylor EMBA 2028 planning assistant." In a fresh Project chat, ask the assistant to read the uploaded file and explain the difference between Finished not submitted and Submitted. If it cannot read the file, troubleshoot access before calling setup complete. Show me how to return to this setup chat via Recents and wait for "back" or "done".
 
 5. Connect Google. My window will leave Claude and go to Google, so give me the WHOLE path in one message before I click anything. Start with: "Heads up: when you connect Google, your browser will leave Claude and go to Google. That's normal. Here is everything that will happen." Then give me this list:
    a. In this chat, click "+" in the chat box, hover over "Connectors", and click Google Drive to turn it on or connect it.
