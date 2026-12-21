@@ -73,3 +73,9 @@ test("assistant instructions cover trimester ranges, grading, and session prepar
   assert.match(agent, /course_sessions.*fall_2026_sessions/);
   assert.match(agent, /exclude cancelled and superseded_aggregate/i);
 });
+
+test("planning includes upcoming work in a planned term before activation", () => {
+  assert.match(agent, /Include matching work from planned trimesters even before activation/);
+  assert.match(agent, /active-term default only for undated work/);
+  assert.match(agent, /gradebook timestamp for an in-class activity/);
+});
