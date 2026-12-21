@@ -22,6 +22,10 @@ Their connected AI should:
 
 Both write interfaces place items in the **same private D1 pending queue**. They never change the public GitHub repository. Immediate field-by-field grouping detects identical and conflicting reports but does **not** independently verify instructor evidence or schedule notifications. Those are later phases.
 
+## Public onboarding smoke check
+
+On the public homepage, open **Download the Reading & Prep upgrade instructions** under **Already have a progress Sheet?** Confirm that it downloads `EMBA-Reading-Upgrade.txt`. The download explains how existing students can update their own private trackers.
+
 ## Backup and emergency shutdown: prerequisite
 
 **Do not open intake to classmates before [the owner-only backup and recovery checklist](../docs/BACKUP-AND-RECOVERY.md) is satisfied.** At least one independently verified private backup is required before first acceptance; seven daily restore points accumulate during the first week. Daily backups must cover approved GitHub files/history, pending D1 data and review/audit metadata (when implemented).
